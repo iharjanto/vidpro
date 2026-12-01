@@ -1,0 +1,2 @@
+# Agent entrypoint
+Read WORKFLOW.md and config.json from the current vidpro revision before starting. WORKFLOW.md is the sole process authority; config.json supplies defaults. Explicit user overrides apply to the current episode only unless the user requests a configuration change. Do not silently fall back to older frameworks. ChatGPT handles content; Codex handles production. Never claim a tool action succeeded without evidence. Do not commit secrets, private assets or episode content to this public rules repository.
