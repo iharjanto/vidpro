@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "type",
+    "platform",
+    "language",
+    "audience",
+    "width",
+    "height",
+    "fps",
+    "max_duration_seconds",
+    "storytelling",
+    "theme",
+    "audio",
+    "subtitles",
+    "branding",
+    "assets"
+  ],
+  "properties": {
+    "type": {
+      "type": "string",
+      "minLength": 1
+    },
+    "platform": {
+      "type": "string",
+      "minLength": 1
+    },
+    "language": {
+      "type": "string",
+      "minLength": 1
+    },
+    "audience": {
+      "type": "string",
+      "minLength": 1
+    },
+    "storytelling": {
+      "type": "string",
+      "minLength": 1
+    },
+    "width": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "height": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "fps": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "max_duration_seconds": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "theme": {
+      "type": "object",
+      "required": [
+        "style",
+        "colors",
+        "typography",
+        "imagery",
+        "motion",
+        "layout"
+      ]
+    },
+    "audio": {
+      "type": "object",
+      "required": [
+        "tts_provider",
+        "music"
+      ]
+    },
+    "subtitles": {
+      "type": "boolean"
+    },
+    "branding": {
+      "type": "object"
+    },
+    "assets": {
+      "type": "object",
+      "required": [
+        "provider",
+        "reuse"
+      ]
+    }
+  }
+}

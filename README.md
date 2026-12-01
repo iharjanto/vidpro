@@ -1,8 +1,9 @@
-# VidPro
-Shared production rules for ChatGPT and Codex. Start with AGENTS.md. Configure defaults in config.json. The workflow and handoff contract are in WORKFLOW.md and schemas/content-package.schema.json.
-
-ChatGPT prompt: Produce an episode about [topic] using vidpro rules. Return the verified Drive content package ID.
-
-Codex prompt: Load episode package [Drive file ID] using vidpro rules. Build and validate the full Remotion Studio preview. Wait for approval before final rendering.
-
-Setup required: choose Drive root folder, configure local production workspace and TTS provider, and test Drive retrieval in Codex. Null settings are unresolved, not working defaults. The public repository must not contain secrets or private episode data.
+# VidPro v2
+Manual-trigger, Studio-first video production. See [WORKFLOW.md](WORKFLOW.md) for the authoritative process and [acceptance tests](workflow/acceptance.md).
+Commands in ChatGPT or Codex:
+- PLAN EP001 | idea | config/explainer-youtube.json
+- BUILD EP001 | Drive package ID
+- REVISE EP001 | changes
+- APPROVE & RENDER EP001 | exact preview fingerprint
+- STATUS EP001
+Android can plan using ChatGPT/Codex and control a connected production PC using Codex Remote or remote desktop where available. PC executes Remotion and TTS. GitHub holds public rules only; Google Drive holds private handoffs/assets, and the local production workspace holds Remotion code. Configure Drive root, workspace, TTS and image access before pilot. No automatic phase transitions. No publishing.

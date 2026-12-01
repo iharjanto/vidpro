@@ -1,15 +1,168 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "type": "object",
-  "required": ["episode_id", "topic", "rules_revision", "config", "status", "research", "scenes", "assets"],
+  "required": [
+    "episode_id",
+    "topic",
+    "rules_revision",
+    "config",
+    "status",
+    "research",
+    "scenes",
+    "assets"
+  ],
   "properties": {
-    "episode_id": {"type": "string", "pattern": "^[A-Za-z0-9_-]+$"},
-    "topic": {"type": "string", "minLength": 1},
-    "rules_revision": {"type": "string", "pattern": "^[a-f0-9]{40}$"},
-    "config": {"type": "object"},
-    "status": {"const": "CONTENT_READY"},
-    "research": {"type": "array", "minItems": 1, "items": {"type": "object", "required": ["claim", "kind"], "properties": {"claim": {"type": "string"}, "kind": {"enum": ["fact", "assumption", "estimate"]}, "source": {"type": "string", "minLength": 1}}, "if": {"properties": {"kind": {"const": "fact"}}}, "then": {"required": ["source"]}}},
-    "scenes": {"type": "array", "minItems": 1, "items": {"type": "object", "required": ["id", "narration", "visual", "asset_ids"], "properties": {"id": {"type": "string"}, "narration": {"type": "string"}, "visual": {"type": "string"}, "asset_ids": {"type": "array", "items": {"type": "string"}}}}},
-    "assets": {"type": "array", "items": {"type": "object", "required": ["id", "version", "drive_file_id", "relative_path"], "properties": {"id": {"type": "string"}, "version": {"type": "integer", "minimum": 1}, "drive_file_id": {"type": "string", "minLength": 1}, "relative_path": {"type": "string", "minLength": 1}, "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}}}}
+    "episode_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_-]+$"
+    },
+    "topic": {
+      "type": "string",
+      "minLength": 1
+    },
+    "rules_revision": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{40}$"
+    },
+    "config": {
+      "type": "object"
+    },
+    "status": {
+      "const": "PLANNED"
+    },
+    "research": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "claim",
+          "kind"
+        ],
+        "properties": {
+          "claim": {
+            "type": "string"
+          },
+          "kind": {
+            "enum": [
+              "fact",
+              "assumption",
+              "estimate"
+            ]
+          },
+          "source": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "if": {
+          "properties": {
+            "kind": {
+              "const": "fact"
+            }
+          }
+        },
+        "then": {
+          "required": [
+            "source"
+          ]
+        }
+      }
+    },
+    "scenes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "narration",
+          "visual",
+          "asset_ids",
+          "motion",
+          "estimated_duration_seconds",
+          "on_screen_text"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "narration": {
+            "type": "string"
+          },
+          "visual": {
+            "type": "string"
+          },
+          "asset_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "motion": {
+            "type": "string"
+          },
+          "estimated_duration_seconds": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "on_screen_text": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "assets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "version",
+          "relative_path",
+          "state"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "version": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "drive_file_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "relative_path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "state": {
+            "enum": [
+              "planned",
+              "available"
+            ]
+          }
+        },
+        "if": {
+          "properties": {
+            "state": {
+              "const": "available"
+            }
+          }
+        },
+        "then": {
+          "required": [
+            "drive_file_id",
+            "sha256"
+          ]
+        }
+      }
+    }
   }
 }

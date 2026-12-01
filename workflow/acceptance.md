@@ -1,0 +1,2 @@
+# Pilot acceptance (not yet executed)
+Use a 60–90 second explainer with 5–7 scenes. Verify Android PLAN and private Drive handoff; PC BUILD and remote Studio access; real TTS duration and asset rights; complete playback and sync; resume without duplicate assets; guard rejects missing approval and changed inputs; explicitly approve exact preview; render and verify MP4 and Drive upload. Record evidence for each check. Do not render to test the guard. Run python -m unittest discover -s tests for guard tests. No production-ready claim until pilot passes.

@@ -1,0 +1,35 @@
+{
+  "type": "explainer",
+  "platform": "youtube",
+  "language": "id-ID",
+  "audience": "general",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "max_duration_seconds": 600,
+  "storytelling": "hook-context-analysis-conclusion-cta",
+  "theme": {
+    "style": "cinematic comic",
+    "colors": [
+      "#14213d",
+      "#fca311",
+      "#ffffff"
+    ],
+    "typography": "sans-serif",
+    "imagery": "consistent characters and cinematic lighting",
+    "motion": "subtle purposeful motion",
+    "layout": "safe margins"
+  },
+  "audio": {
+    "tts_provider": null,
+    "music": "licensed only"
+  },
+  "subtitles": true,
+  "branding": {
+    "enabled": false
+  },
+  "assets": {
+    "provider": "chatgpt",
+    "reuse": true
+  }
+}
