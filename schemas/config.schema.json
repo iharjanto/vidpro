@@ -84,6 +84,56 @@
         "provider",
         "reuse"
       ]
+    },
+    "narrative": {
+      "type": "object",
+      "properties": {
+        "arc": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "stage",
+              "start_fraction",
+              "end_fraction"
+            ],
+            "properties": {
+              "stage": {
+                "type": "string"
+              },
+              "start_fraction": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "end_fraction": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    "motion": {
+      "type": "object"
+    },
+    "content_strategy": {
+      "type": "object"
+    },
+    "components": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "codec": {
+      "type": "string"
+    },
+    "target_duration_seconds": {
+      "type": "number",
+      "exclusiveMinimum": 0
     }
   }
 }

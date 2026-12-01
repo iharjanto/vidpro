@@ -1,0 +1,260 @@
+{
+  "type": "explainer",
+  "platform": "youtube-shorts",
+  "language": "id-ID",
+  "audience": "general",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "max_duration_seconds": 35,
+  "storytelling": "friction-mechanism-flow-payoff",
+  "theme": {
+    "style": "deep tech",
+    "colors": [
+      "#0B0F17",
+      "#38BDF8",
+      "#FBBF24",
+      "#F87171",
+      "#F8FAFC"
+    ],
+    "typography": "sans-serif",
+    "imagery": "consistent characters and cinematic lighting",
+    "motion": "subtle purposeful motion",
+    "layout": "safe margins",
+    "background": "#0B0F17",
+    "texture": {
+      "type": "dot_grid",
+      "opacity": 0.04
+    },
+    "glow": {
+      "color": "#3B82F6",
+      "opacity": 0.18,
+      "type": "radial_behind_subject"
+    },
+    "composition": {
+      "headline_top_fraction": 0.3,
+      "negative_space_fraction": [
+        0.4,
+        0.5
+      ],
+      "words_per_line": [
+        3,
+        5
+      ],
+      "icon_stroke_px": [
+        2.5,
+        3
+      ],
+      "safe_zone_fraction": {
+        "top": 0.13020833333333334,
+        "bottom": 0.17708333333333334,
+        "left": 0.05555555555555555,
+        "right": 0.05555555555555555
+      }
+    }
+  },
+  "audio": {
+    "tts_provider": null,
+    "voice": {
+      "preferred_provider": "edge-tts",
+      "preferred_voice": "id-ID-ArdiNeural",
+      "rate": "+8%",
+      "pitch": "-2Hz",
+      "peak_dbfs": -4,
+      "eq": [
+        {
+          "hz": 2500,
+          "db": 2
+        },
+        {
+          "hz": 4000,
+          "db": 1.5
+        },
+        {
+          "hz": 300,
+          "db": -3
+        }
+      ],
+      "compression": {
+        "ratio": 3,
+        "attack_ms": 10,
+        "release_ms": 80
+      }
+    },
+    "music": "licensed only",
+    "music_bed": {
+      "genre": "minimal_ambient_pulse",
+      "gain_db": -28,
+      "duck_gain_db": -35,
+      "fade_in_seconds": 1.5,
+      "fade_out_seconds": 0.8
+    },
+    "sfx": {
+      "icon_appear": {
+        "type": "soft_mechanical_click",
+        "gain_db": -18,
+        "duration_seconds": 0.08
+      },
+      "flow_move": {
+        "type": "low_electric_hum_whoosh",
+        "gain_db": -20,
+        "duration_seconds": 0.4
+      },
+      "stat_reveal": {
+        "type": "ding_light",
+        "gain_db": -16
+      },
+      "section_change": {
+        "type": "transition_swoosh",
+        "gain_db": -22
+      },
+      "cta_pulse": {
+        "type": "heartbeat_soft",
+        "gain_db": -24
+      }
+    },
+    "master": {
+      "target_lufs": -14,
+      "max_true_peak_dbtp": -1
+    }
+  },
+  "subtitles": true,
+  "branding": {
+    "enabled": false
+  },
+  "assets": {
+    "provider": "chatgpt",
+    "reuse": true
+  },
+  "codec": "h264",
+  "narrative": {
+    "persona": "Teman yang paham, anti pamer istilah",
+    "pronouns": [
+      "kita",
+      "kamu"
+    ],
+    "words_per_minute": [
+      155,
+      170
+    ],
+    "sentence_words_max": 15,
+    "transitions": [
+      "Nah ini yang menarik",
+      "Tapi tunggu dulu",
+      "Terus?"
+    ],
+    "avoid": [
+      "Jadi pada video kali ini",
+      "Sebelum kita mulai",
+      "Subscribe"
+    ],
+    "analogy": "everyday, technically accurate",
+    "arc": [
+      {
+        "stage": "friction",
+        "start_fraction": 0,
+        "end_fraction": 0.11428571428571428
+      },
+      {
+        "stage": "mechanism",
+        "start_fraction": 0.11428571428571428,
+        "end_fraction": 0.4
+      },
+      {
+        "stage": "flow",
+        "start_fraction": 0.4,
+        "end_fraction": 0.8
+      },
+      {
+        "stage": "payoff",
+        "start_fraction": 0.8,
+        "end_fraction": 1
+      }
+    ]
+  },
+  "motion": {
+    "spring": {
+      "icon_appear": {
+        "damping": 14,
+        "stiffness": 120
+      },
+      "text_slide": {
+        "damping": 18,
+        "stiffness": 150
+      },
+      "cta_pulse": {
+        "damping": 10,
+        "stiffness": 80
+      }
+    },
+    "visual_reset_seconds": [
+      2.5,
+      3.5
+    ],
+    "trigger": "narration emphasis",
+    "flow_dots": {
+      "size_px": 6,
+      "color": "#38BDF8",
+      "speed_px_per_second": 280,
+      "gap_px": 40,
+      "path_stroke_px": 1.5,
+      "path_color": "rgba(255,255,255,0.08)",
+      "line_reveal_seconds": 0.6,
+      "active_pulse_scale": 1.03,
+      "active_pulse_period_seconds": 2,
+      "blocked_dots": false
+    },
+    "easing": {
+      "flow_line": "ease-out cubic",
+      "text_reveal": "ease-out expo",
+      "count_up": "ease-out expo"
+    },
+    "crossfade_seconds": 0.3,
+    "hook_word": {
+      "from": {
+        "y": 60,
+        "opacity": 0,
+        "scale": 0.85
+      },
+      "to": {
+        "y": 0,
+        "opacity": 1,
+        "scale": 1
+      },
+      "delay_seconds": 0.15,
+      "spring": {
+        "stiffness": 180,
+        "damping": 22
+      }
+    },
+    "stat_number": {
+      "duration_seconds": 1.2,
+      "easing": "ease-out expo"
+    },
+    "list_item": {
+      "stagger_seconds": 0.5,
+      "spring": {
+        "stiffness": 120,
+        "damping": 18
+      },
+      "skeleton": true
+    }
+  },
+  "components": [
+    "HookScene",
+    "FlowDiagram",
+    "StatBlock",
+    "ImageScene",
+    "ComparisonScene",
+    "Subtitle",
+    "CTAScene",
+    "TimelineScene",
+    "ListScene",
+    "ChartScene"
+  ],
+  "content_strategy": {
+    "focus": "everyday black-box mechanisms and practical insight",
+    "avoid": "shallow clickbait or textbook lecture"
+  },
+  "target_duration_seconds": 35
+}

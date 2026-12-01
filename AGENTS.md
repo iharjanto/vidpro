@@ -1,2 +1,3 @@
 # VidPro agent entrypoint
 Read WORKFLOW.md and the selected config package before work. WORKFLOW.md is the sole process authority. Execute only the explicitly requested phase. Never render stills, trial videos or final MP4 before explicit approval of the exact Studio revision. Studio playback and non-render validation are allowed. Never invent successful tool results. Keep secrets, private episode content and assets out of this public rules repository. Do not silently substitute providers or revive older workflows.
+For package selection and initial-prompt customization, read config/README.md. These configuration rules do not alter WORKFLOW.md.
