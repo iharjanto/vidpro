@@ -1,0 +1,8 @@
+{
+  "version": "1.0",
+  "video": {"language": "id-ID", "format": "explainer", "max_duration_seconds": 600, "width": 1920, "height": 1080, "fps": 30},
+  "visual": {"style": "cinematic_comic", "generation_mode": "hybrid", "primary_provider": "chatgpt", "fallback_provider": "codex", "reuse_assets": true},
+  "storage": {"provider": "google_drive", "root_folder_id": null, "asset_library": "asset_library", "episodes": "episodes", "exports": "exports"},
+  "audio": {"tts_provider": null},
+  "production": {"engine": "remotion", "workspace": null}
+}
