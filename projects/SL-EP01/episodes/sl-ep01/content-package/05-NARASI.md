@@ -1,91 +1,91 @@
 ## S01
 
-Pernah melihat gelombang yang mulus di osiloskop, tetapi saat datanya dibuka, yang muncul hanya deretan angka?
+Di layar osiloskop, kita melihat gelombang yang mulus. Begitu datanya disimpan, yang muncul malah deretan angka. Kok bisa? Kita ikuti satu tegangan sensor dari layar sampai jadi deret angka.
 
 ## S02
 
-Kedua tampilan ini bisa berasal dari tegangan sensor yang sama. Cara kita memilih titik waktu menentukan bentuk datanya.
+Lihat grafik dan deret angka ini. Keduanya bisa berasal dari sensor yang sama. Garis menunjukkan bagaimana tegangan berubah, sementara penanda menunjukkan tegangan pada waktu yang dipilih.
 
 ## S03
 
-Isyarat membawa informasi tentang suatu besaran. Di contoh kita, informasinya adalah tegangan sensor yang berubah terhadap waktu.
+Sinyal membawa informasi. Pada contoh ini, informasi yang kita baca adalah tegangan sensor dan bagaimana nilainya berubah dari waktu ke waktu.
 
 ## S04
 
-Pada model waktu kontinu, kita bisa menanyakan nilai tegangan pada setiap waktu. Termasuk waktu di antara dua tanda pada sumbu.
+Mulai dari garis biru. Pada model waktu kontinu, kita bisa menanyakan nilai tegangan kapan saja, termasuk tepat di antara dua tanda waktu pada grafik.
 
 ## S05
 
-Pada deret waktu diskrit, kita membaca nilai pada indeks bulat. Nol untuk sampel pertama, satu untuk sampel berikutnya, dan seterusnya.
+Sekarang lihat penandanya. Pada waktu diskrit, kita hanya membaca titik yang tercatat. Kita beri nomor nol, satu, dua, dan seterusnya.
 
 ## S06
 
-Jika interval sampel kita sebut T S, waktu sampel ke n sama dengan n dikali T S. Indeks n sendiri tidak bersatuan.
+Kita ambil sampel dengan jarak waktu yang tetap. Untuk mencari waktu sampel nomor tiga, kalikan tiga dengan jarak antarsampel. Angka tiga itu nomor urut. Hasil perkaliannya baru punya satuan detik.
 
 ## S07
 
-Mengambil sampel memilih waktu pengamatan. Sampelnya tetap bisa memiliki amplitudo pecahan, misalnya satu koma empat volt.
+Yang kita pilih saat mengambil sampel adalah waktunya. Nilai tegangannya sendiri masih boleh berupa pecahan, seperti satu koma empat volt.
 
 ## S08
 
-Sekarang kita gunakan satu contoh. Tegangan berbentuk sinus, dengan amplitudo dua volt dan frekuensi dua hertz.
+Mari pakai satu gelombang yang sama sampai akhir contoh. Bentuknya sinus, tinggi puncaknya dua volt, dan gelombangnya berulang dua kali setiap detik.
 
 ## S09
 
-Lihat sumbu vertikal. Gelombang bergerak dari minus dua sampai plus dua volt. Jarak dari garis tengah ke puncak adalah dua volt.
+Untuk membaca amplitudo, lihat jarak dari garis tengah ke puncak. Di grafik ini jaraknya dua volt. Lembahnya berada dua volt di bawah garis tengah.
 
 ## S10
 
-Frekuensi dua hertz berarti dua putaran setiap detik. Maka satu putaran memerlukan setengah detik. Ukur dari satu titik ke titik yang fasenya sama.
+Sekarang lihat dua puncak yang berurutan. Jarak waktunya setengah detik. Masuk akal, kan? Kalau ada dua siklus dalam satu detik, satu siklus butuh setengah detik.
 
 ## S11
 
-Ambil satu sampel setiap nol koma satu dua lima detik. Kita mulai di waktu nol. Tegangan pertamanya nol volt.
+Kita ambil satu sampel setiap nol koma satu dua lima detik. Mulai dari waktu nol. Gelombang berada di garis tengah, jadi sampel nomor nol bernilai nol volt.
 
 ## S12
 
-Pada sampel berikutnya, waktu sudah berjalan seperempat periode. Titiknya berada tepat di puncak, dua volt.
+Untuk sampel nomor satu, maju satu langkah waktu. Kita tiba di seperempat periode, tepat di puncak gelombang. Nilainya dua volt.
 
 ## S13
 
-Setelah setengah periode, gelombang melintasi garis tengah lagi. Jadi sampel ketiga kembali bernilai nol.
+Untuk sampel nomor dua, kita maju satu langkah lagi. Sekarang tepat setengah periode. Lihat garis biru. Tegangannya kembali melintas di nol volt.
 
 ## S14
 
-Setelah tiga perempat periode, sampel berada di lembah gelombang. Nilainya minus dua volt.
+Di sampel nomor tiga, kita berada di tiga perempat periode. Lihat titik paling bawah pada grafik. Nilainya minus dua volt.
 
 ## S15
 
-Pada akhir periode, nilainya kembali nol. Tanda batang menunjukkan nilai tiap sampel. Sampel terakhir juga menjadi titik awal siklus berikutnya.
+Pada sampel nomor empat, satu siklus sudah selesai dan nilainya kembali nol. Batang-batang ini menunjukkan nilai yang kita catat. Titik terakhir juga mengawali siklus berikutnya.
 
 ## S16
 
-Isyarat langkah berpindah dari nol ke satu lalu tetap di satu. Bentuk ini bisa mewakili perubahan masukan saat sakelar diaktifkan.
+Sinus tadi hanya salah satu bentuk sinyal. Sekarang lihat sinyal langkah. Nilainya naik dari nol ke satu, lalu tetap di sana. Bayangkan sakelar yang dinyalakan dan dibiarkan menyala.
 
 ## S17
 
-Pulsa persegi naik selama selang tertentu, lalu turun lagi. Karena itu, kita bisa membaca lebar pulsanya dari jarak antara tepi naik dan tepi turun.
+Kalau sakelar hanya menyala sebentar, bentuknya mirip pulsa persegi. Nilainya naik, bertahan, lalu turun. Untuk mencari lebar pulsa, ukur jarak dari tepi naik ke tepi turun.
 
 ## S18
 
-Pada impuls satuan diskrit, hanya sampel di indeks nol yang bernilai satu. Sampel di indeks yang lain bernilai nol.
+Dalam waktu diskrit, ada contoh yang lebih singkat. Impuls satuan hanya memiliki satu sampel bernilai satu, tepat di indeks nol. Sampel lainnya bernilai nol.
 
 ## S19
 
-Untuk waktu kontinu, impuls Dirac adalah model ideal dengan luas satu. Panah di nol menandai letaknya, dan angka satu menyatakan luasnya.
+Pada grafik kontinu, kita juga punya impuls ideal, namanya impuls Dirac. Panah menunjukkan kapan impuls itu terjadi. Angka satu menandai luasnya. Di grafik diskrit tadi, angka satu menunjukkan tinggi sampel.
 
 ## S20
 
-Kurva eksponensial meluruh cepat pada awalnya, lalu mendekati nol lebih pelan. Bentuk seperti ini akan muncul kembali saat kita membahas kapasitor.
+Contoh terakhir adalah peluruhan eksponensial. Mula-mula kurva turun cepat. Lalu makin lama makin dekat ke nol. Bentuk ini akan muncul lagi saat kita membahas kapasitor.
 
 ## S21
 
-Sekarang coba prediksi. Periodenya tetap setengah detik. Kalau interval sampel kita bagi dua, berapa banyak sampel dalam satu periode?
+Kembali ke sinus dua hertz tadi. Satu putaran butuh setengah detik. Kalau kita ambil sampel dua kali lebih sering, berapa titik yang kita catat dalam satu putaran?
 
 ## S22
 
-Jawabannya delapan. Setengah detik dibagi nol koma nol enam dua lima detik sama dengan delapan. Hitung indeks nol sampai tujuh dalam satu periode.
+Jawabannya delapan. Bagi setengah detik dengan jarak sampel baru, nol koma nol enam dua lima detik. Sampel nomor nol sampai tujuh masuk satu periode. Sampel nomor delapan memulai periode berikutnya.
 
 ## S23
 
-Sebagai latihan, gunakan interval seperempat detik dan tulis tiga nilai pertama. Bandingkan deretnya dengan gelombang asal. Di pertemuan berikutnya, kita akan menggeser dan membalik isyarat.
+Untuk latihan, coba ambil sampel tiap seperempat detik dan tulis tiga nilai pertama. Cocokkan dengan grafik sinus yang sama. Di pertemuan berikutnya, kita akan belajar menggeser dan membalik sinyal.
