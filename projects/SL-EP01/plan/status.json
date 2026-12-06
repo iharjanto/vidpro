@@ -1,13 +1,13 @@
 {
   "episode_id": "SL-EP01",
   "state": "BUILDING",
-  "candidate_fingerprint": "8588e8484b9227be36819655cfeca1221d6af270d429acd64df1d0c63dd06284",
+  "candidate_fingerprint": "6bdf00c76ee447d26c3e111581f69dedbbf1c22c1c5b532837a6d6cf31af2cb7",
   "frames": 7277,
   "fps": 30,
   "qa": [
     "TypeScript lulus",
-    "23 WAV dan timeline memakai versi sebelumnya",
-    "Animasi masuk teks, plot progresif, sorotan sampel, dan hitung mundur kuis",
-    "Review playback revisi masih diperlukan"
+    "23 shot, WAV untuk tiap shot, 7277 frame",
+    "Gerak mengikuti frame; tema konsisten, penekanan teks bertahap dan plot stabil pada contoh sampling",
+    "Playback revisi dan sinkronisasi kata belum ditinjau"
   ]
 }

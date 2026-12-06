@@ -1,8 +1,14 @@
 import React from 'react';
-import {AbsoluteFill, Audio, Composition, Series, registerRoot, staticFile, useCurrentFrame, useVideoConfig, interpolate, Easing} from 'remotion';
+import {AbsoluteFill, Audio, Composition, Series, registerRoot, staticFile, useCurrentFrame, useVideoConfig, interpolate, Easing, spring} from 'remotion';
 import cues from './timeline.json';
 
-const navy='#14213d', blue='#2366cc', amber='#ad5200', grid='#dbe6f3';
+const theme={
+  ink:'#14213d', signal:'#2366cc', focus:'#ad5200', grid:'#dbe6f3',
+  paper:'#fff', base:'#eef4fc', sky:'#cfe2ff', sand:'#ffe7c4',
+  highlight:'#fff2dc', reference:'#7d9bbd', font:'Arial, sans-serif',
+  entrance:{damping:22, stiffness:195, mass:.8, overshootClamping:true},
+};
+const {ink:navy, signal:blue, focus:amber, grid}=theme;
 const sine=(t:number)=>2*Math.sin(4*Math.PI*t);
 type Cue=typeof cues[number];
 
@@ -26,7 +32,7 @@ const reveal = (frame:number, start:number, duration:number) =>
 function Graph({kind, frame, focus, fps}:{kind:string;frame:number;focus:number;fps:number}) {
   const trace=reveal(frame,0,fps*1.2);
   const mark=reveal(frame,focus,fps*.55);
-  const strokeReveal={pathLength:1,strokeDasharray:1,strokeDashoffset:1-trace};
+  
   const waves=['scope','period','sample','s0','s1','s2','s3','question','answer'];
   const wave=waves.includes(kind);
   const min=wave?0:-1, max=wave?1:3;
@@ -37,12 +43,14 @@ function Graph({kind, frame, focus, fps}:{kind:string;frame:number;focus:number;
   const dots=kind==='answer'?16:8;
   const showSamples=['sample','s0','s1','s2','s3','question','answer'].includes(kind);
   const special=/^s[0-3]$/.test(kind)?Number(kind[1]):-1;
+  const isStudy=kind==='sample'||kind==='answer'||special>=0;
+  const strokeReveal={pathLength:1,strokeDasharray:1,strokeDashoffset:isStudy?0:1-trace};
   const tx=wave?(kind==='answer'?[0,.25,.5,.75,1]:[0,.125,.25,.375,.5,.625,.75,.875,1]):[-1,0,1,2,3];
-  const base=kind==='sample'||kind==='question'||kind==='answer'?'#7d9bbd':blue;
+  const base=kind==='sample'||kind==='question'||kind==='answer'?theme.reference:blue;
   const work = kind==='step'?[[-1,0],[0,0],[0,1],[3,1]]:kind==='pulse'?[[-1,0],[0,0],[0,1],[1,1],[1,0],[3,0]]:pts.map(p=>[p*3,2*Math.exp(-p*4)]);
   const delta=kind==='impulse'||kind==='dirac';
   return <svg width="1510" height="530" viewBox="0 0 1510 530" role="img" aria-label={kind}>
-    <rect x="3" y="3" width="1495" height="520" rx="25" fill="white" stroke={grid} strokeWidth="3"/>
+    <rect x="3" y="3" width="1495" height="520" rx="25" fill={theme.paper} stroke={grid} strokeWidth="3"/>
     {[-2,-1,0,1,2].map(v=><g key={v}><line x1="128" x2="1388" y1={y(v)} y2={y(v)} stroke={v===0?navy:grid} strokeWidth={v===0?2:1}/><text x="104" y={y(v)+9} textAnchor="end" fontSize="24" fill={navy}>{v}</text></g>)}
     {tx.map(v=><g key={v}><line x1={x(v)} x2={x(v)} y1="104" y2="474" stroke={grid}/><text x={x(v)} y="507" textAnchor="middle" fontSize="24" fill={navy}>{kind==='impulse'?v:String(v).replace('.',',')}</text></g>)}
     <text x="47" y="74" fontSize="27" fontWeight="700" fill={navy}>{wave?'Tegangan (V)':'Amplitudo'}</text>
@@ -52,12 +60,12 @@ function Graph({kind, frame, focus, fps}:{kind:string;frame:number;focus:number;
     {showSamples&&Array.from({length:dots+1},(_,n)=>n).filter(n=>special<0||n<=special).map(n=>{
       const t=n/dots;
       const active=n===special;
-      const amount=special>=0?(active?mark:1):reveal(frame,fps*.4+n*fps*.085,fps*.3);
+      const amount=special>=0?(active?mark:1):reveal(frame,(kind==='answer'?focus:fps*.4)+n*fps*.11,fps*.32);
       const tip=y(sine(t)*amount);
       return <g key={n} opacity={amount}>
         {active&&<line x1={x(t)} x2={x(t)} y1="112" y2="474" stroke={amber} strokeWidth="2" strokeDasharray="7 7" opacity=".55"/>}
         <line x1={x(t)} x2={x(t)} y1={y(0)} y2={tip} stroke={amber} strokeWidth="4"/>
-        {active&&<circle cx={x(t)} cy={tip} r={16+10*amount} fill="none" stroke={amber} opacity=".32" strokeWidth="3"/>}
+        {active&&<circle cx={x(t)} cy={tip} r={16+10*amount+2*Math.sin(Math.max(0,frame-focus)/fps*4)} fill="none" stroke={amber} opacity=".32" strokeWidth="3"/>}
         <circle cx={x(t)} cy={tip} r={active?12:7} fill={amber}/>
       </g>;
     })}
@@ -69,34 +77,63 @@ function Graph({kind, frame, focus, fps}:{kind:string;frame:number;focus:number;
   </svg>;
 }
 
-function Shot({cue}:{cue:Cue}) {
-  const f=useCurrentFrame(),{fps}=useVideoConfig();
-  const index=Number(cue.file.slice(1,3))-1;
+function LessonTitle({title}:{title:string}) {
+  const frame=useCurrentFrame();
+  const {fps}=useVideoConfig();
+  const enter=spring({frame,fps,config:theme.entrance});
+  return <h1 style={{fontSize:76,margin:'32px 0 12px',lineHeight:1.03,letterSpacing:-1.9,
+    opacity:enter,translate:'0 '+20*(1-enter)+'px',scale:.98+.02*enter,transformOrigin:'left center'}}>{title}</h1>;
+}
+
+function TeachingCue({cue,focus,keyword,speechEnd}:{cue:Cue;focus:number;keyword:string;speechEnd:number}) {
+  const frame=useCurrentFrame();
+  const {fps}=useVideoConfig();
+  const enter=spring({frame:frame-focus,fps,config:theme.entrance});
+  const exit=1-reveal(frame,cue.frames-fps*.22,fps*.22);
+  const sweep=reveal(frame,focus+fps*.14,fps*.41);
+  const questionHold=cue.kind==='question'&&frame>=speechEnd;
+  const note=reveal(frame,focus+fps*.22,fps*.42);
+  return <div style={{display:'flex',alignItems:'center',justifyContent:'center',gap:22,marginTop:12,minHeight:55,opacity:exit}}>
+    <span style={{position:'relative',isolation:'isolate',fontVariantNumeric:'tabular-nums',
+      fontSize:32,fontWeight:700,color:amber,padding:'7px 17px',opacity:enter,
+      translate:'0 '+(13*(1-enter)-6*(1-exit))+'px',scale:.96+.04*enter}}>
+      <span style={{position:'absolute',inset:0,zIndex:-1,background:theme.highlight,borderRadius:12,
+        scale:sweep+' 1',transformOrigin:'left center'}}/>
+      {questionHold?'Waktu untuk menjawab: '+Math.ceil((cue.frames-frame)/fps)+' dtk':keyword}
+    </span>
+    {cue.note&&cue.note!==keyword&&<span style={{fontSize:28,color:blue,opacity:note,translate:'0 '+8*(1-note)+'px'}}>{cue.note}</span>}
+  </div>;
+}
+
+function Captions({captions}:{captions:Cue['captions']}) {
+  const frame=useCurrentFrame();
+  const caption=captions.find(({start,end})=>frame>=start&&frame<end);
+  return <div style={{position:'absolute',left:180,right:180,bottom:56,textAlign:'center',fontSize:39,lineHeight:1.23}}>
+    {caption&&<span style={{background:navy,color:theme.paper,padding:'6px 14px',boxDecorationBreak:'clone'}}>{caption.text}</span>}
+  </div>;
+}
+
+function Plot({kind,focus}:{kind:string;focus:number}) {
+  const frame=useCurrentFrame();
+  const {fps}=useVideoConfig();
+  return <div style={{marginTop:31,alignSelf:'center'}}><Graph kind={kind} frame={frame} focus={focus} fps={fps}/></div>;
+}
+
+function Shot({cue,index}:{cue:Cue;index:number}) {
   const [fraction,keyword]=emphasis[index];
   const speechEnd=cue.captions.at(-1)?.end??cue.frames;
   const focus=Math.round(speechEnd*fraction);
-  const enter=reveal(f,0,fps*.42);
-  const highlight=reveal(f,focus,fps*.45);
-  const questionHold=cue.kind==='question'&&f>=speechEnd;
-  const caption=cue.captions.find(c=>f>=c.start&&f<c.end);
-  return <AbsoluteFill style={{background:'#eef4fc',color:navy,fontFamily:'Arial, sans-serif',padding:'62px 110px'}}>
-    <div style={{fontSize:31,fontWeight:700,color:blue}}>Sistem Linear · Pertemuan 1</div>
-    <h1 style={{fontSize:78,margin:'32px 0 12px',lineHeight:1.03,opacity:enter,transform:'translateY('+14*(1-enter)+'px)'}}>{cue.title}</h1>
-    <div style={{marginTop:31,alignSelf:'center'}}><Graph kind={cue.kind} frame={f} focus={focus} fps={fps}/></div>
-    <div style={{display:'flex',alignItems:'center',justifyContent:'center',gap:22,marginTop:12,minHeight:55}}>
-      <span style={{fontSize:32,fontWeight:700,color:amber,background:'#fff2dc',borderRadius:12,padding:'7px 17px',
-        opacity:highlight,transform:'translateY('+12*(1-highlight)+'px)'}}>
-        {questionHold?'Waktu untuk menjawab · '+Math.ceil((cue.frames-f)/fps)+' dtk':keyword}
-      </span>
-      {cue.note&&<span style={{fontSize:28,color:blue,opacity:highlight}}>{cue.note}</span>}
-    </div>
-    <div style={{position:'absolute',left:180,right:180,bottom:56,textAlign:'center',fontSize:39,lineHeight:1.23}}>
-      {caption&&<span style={{background:navy,color:'white',padding:'6px 14px',boxDecorationBreak:'clone'}}>{caption.text}</span>}
-    </div>
+  return <AbsoluteFill style={{background:`radial-gradient(ellipse at 9% 0%, ${theme.sky}, transparent 43%), radial-gradient(ellipse at 98% 94%, ${theme.sand}, transparent 32%), ${theme.base}`,
+    color:navy,fontFamily:theme.font,padding:'62px 110px'}}>
+    <div style={{fontSize:31,fontWeight:700,color:blue}}>Sistem Linear &middot; Pertemuan 1</div>
+    <LessonTitle title={cue.title}/>
+    <Plot kind={cue.kind} focus={focus}/>
+    <TeachingCue cue={cue} focus={focus} keyword={keyword} speechEnd={speechEnd}/>
+    <Captions captions={cue.captions}/>
     <Audio src={staticFile('audio/'+cue.file)}/>
   </AbsoluteFill>;
 }
-const Episode=()=> <Series>{cues.map(cue=><Series.Sequence key={cue.file} durationInFrames={cue.frames}><Shot cue={cue}/></Series.Sequence>)}</Series>;
+const Episode=()=> <Series>{cues.map((cue,index)=><Series.Sequence key={cue.file} name={cue.file.replace('.wav','')+' '+cue.title} durationInFrames={cue.frames}><Shot cue={cue} index={index}/></Series.Sequence>)}</Series>;
 const Root=()=> <Composition id="SL-EP01" component={Episode} width={1920} height={1080} fps={30} durationInFrames={cues.reduce((n,c)=>n+c.frames,0)}/>;
 registerRoot(Root);
 
