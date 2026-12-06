@@ -1,120 +1,119 @@
 ## S01
 
-Pulsa sensor ini aktif dari nol sampai dua detik. Kalau di rumusnya muncul t dikurangi dua, ke mana pulsa ini pindah?
+Lihat pulsa ini. Awalnya aktif dari detik nol sampai detik dua. Kalau di rumusnya t kita ganti dengan t kurang dua, pulsanya muncul lebih cepat atau lebih lambat? Simpan dulu tebakanmu.
 
 ## S02
 
-Pertemuan lalu kita membaca grafik sinyal. Kali ini kita ubah grafiknya. Untuk tahu hasilnya, kita akan melacak titik tempat sinyal berubah.
+Pertemuan lalu kita membaca grafik. Kali ini kita mengubahnya. Caranya, tandai dulu bagian yang mudah dilacak, seperti awal dan akhir pulsa.
 
 ## S03
 
-Kita mulai dari pulsa satu volt. Di dalam interval nol sampai dua detik, grafiknya datar. Di luar interval itu, nilainya nol.
+Ini pulsa yang akan kita pakai berulang kali. Tingginya satu volt dan aktif dari nol sampai dua detik. Di luar waktu itu, nilainya nol.
 
 ## S04
 
-Kalau seluruh sinyal kita kalikan dua, satu volt menjadi dua volt. Pilih satu titik di tengah pulsa, lalu lihat ke mana titik itu naik.
+Mulai dari mengubah tinggi. Kalikan pulsa dengan dua. Titik satu volt menjadi dua volt, tetapi waktunya tetap sama. Ikuti satu titik untuk melihat bedanya.
 
 ## S05
 
-Kalau dikali minus satu, titik satu volt turun ke minus satu volt pada waktu yang sama. Bayangkan sumbu waktu sebagai cerminnya.
+Kalau dikali minus satu, satu volt berubah menjadi minus satu volt. Titiknya turun ke bawah garis waktu, tepat di waktu yang sama.
 
 ## S06
 
-Bandingkan ketiganya. Tingginya bisa positif atau negatif, tetapi semua pulsa mulai dan berakhir pada waktu yang sama.
+Lihat ketiga grafik. Tingginya berbeda, tetapi posisi awal dan akhirnya tetap sama. Jadi kita hanya mengubah amplitudo.
 
 ## S07
 
-Kalau angka pengali berada di luar fungsi, kita ubah nilai vertikal pada setiap waktu. Nanti kita lihat apa yang terjadi jika angkanya masuk ke dalam kurung.
+Petunjuknya ada di rumus. Angka di luar kurung mengalikan nilai sinyal. Setelah ini kita ubah angka di dalam kurung untuk melihat pengaruhnya pada waktu.
 
 ## S08
 
-Sekarang kembali ke pertanyaan awal. Pulsa mulai ketika waktu yang dibaca oleh fungsi mencapai nol. Untuk t dikurangi dua, kapan itu terjadi?
+Kembali ke pulsa tadi. Tepi kirinya semula ada di detik nol. Pada x dari t kurang dua, tepi itu muncul saat bagian dalam kurung bernilai nol. Kapan itu terjadi?
 
 ## S09
 
-Kalau t sama dengan dua detik, isi kurungnya nol. Jadi tepi awal yang dulu berada di nol sekarang berada di dua detik.
+Saat t dua detik, dua dikurangi dua sama dengan nol. Artinya, tepi yang semula ada di nol sekarang muncul pada dua detik.
 
 ## S10
 
-Tepi yang satunya masuk saat isi kurung mencapai dua. Tambah dua pada kedua ruas. Kita dapat waktu empat detik.
+Untuk tepi akhir, bagian dalam kurung harus sama dengan dua. Jadi t dikurangi dua sama dengan dua. Tambahkan dua, dan tepinya jatuh di empat detik.
 
 ## S11
 
-Tarik garis datar di antara kedua tepi baru. Sekarang kelihatan bahwa kita memperoleh pulsa yang sama, mundur dua detik pada garis waktu, sehingga muncul lebih lambat.
+Sambungkan kedua tepi baru. Pulsa yang semula aktif dari nol sampai dua detik kini aktif dari dua sampai empat detik. Ia muncul dua detik lebih lambat.
 
 ## S12
 
-Coba ganti jadi t ditambah dua. Saat t minus dua, isi kurungnya sudah nol. Pulsa pun mulai dua detik lebih awal dan berakhir di nol.
+Sekarang ganti menjadi x dari t ditambah dua. Bagian dalam kurung sudah bernilai nol saat t minus dua. Jadi pulsa muncul dua detik lebih awal dan berakhir di nol.
 
 ## S13
 
-Prinsipnya sama untuk sinyal diskrit. Kalau penanda semula muncul di indeks nol, pada x dari n dikurangi dua penandanya muncul di indeks dua. Satuannya sampel.
+Cara yang sama berlaku pada sinyal diskrit. Jika batang semula ada di indeks nol, x dari n dikurangi dua memindahkannya ke indeks dua. Kali ini jaraknya dua sampel.
 
 ## S14
 
-Apa yang terjadi kalau waktu di dalam kurung dikali dua? Kita cari lagi dua waktu ketika isi kurung sama dengan nol dan dua.
+Berikutnya kita ubah lebar pulsa. Pada x dari dua t, cari lagi kapan bagian dalam kurung bernilai nol dan kapan bernilai dua.
 
 ## S15
 
-Tepi pertama tetap di nol. Tepi kedua sekarang berada di satu detik, sebab dua kali satu sama dengan dua. Jadi lebar pulsa tinggal satu detik.
+Tepi awal tetap di nol. Tepi akhirnya sudah tercapai saat t satu detik, karena dua kali satu sama dengan dua. Lebar pulsa sekarang tinggal setengahnya.
 
 ## S16
 
-Kalau argumennya t dibagi dua, fungsi mencapai waktu dua ketika t sudah empat detik. Lebar pulsa menjadi dua kali lipat, dan tingginya tetap satu volt.
+Kalau di dalam kurung t dibagi dua, tepi akhirnya baru tercapai pada empat detik. Pulsa jadi dua kali lebih lebar, sementara tingginya tetap satu volt.
 
 ## S17
 
-Untuk membalik waktu, kita cari kapan minus t bernilai nol dan kapan minus t bernilai dua. Tepi di nol tetap. Tepi di dua pindah ke minus dua.
+Untuk membalik waktu, pakai x dari minus t. Tepi di nol tetap di nol. Tepi yang tadinya di dua detik pindah ke minus dua detik.
 
 ## S18
 
-Pada pulsa persegi, pembalikan arah sulit terlihat. Coba gunakan tanjakan. Bagian tertinggi yang semula di kanan sekarang muncul di kiri, lalu grafik turun menuju nol.
+Pulsa persegi terlihat sama jika urutannya dibalik. Supaya arahnya terlihat, coba pakai garis yang menanjak. Puncak yang tadinya di kanan pindah ke kiri. Dari kiri ke kanan, grafik hasilnya sekarang menurun.
 
 ## S19
 
-Cek dua hal sebelum menggambar. Berapa jarak antara tepi baru? Lalu, apakah urutan titik berubah? Dengan dua cek ini, kita bisa membaca skala dan arah waktu.
+Setelah menemukan dua tepi baru, ukur jaraknya untuk tahu lebar pulsa. Lalu cek tepi mana yang muncul dulu. Dari situ kamu bisa tahu apakah bentuknya juga terbalik.
 
 ## S20
 
-Sekarang coba gabungkan dua operasi. Pulsa asal aktif saat argumennya berada dari nol sampai dua. Kalau argumennya dua t dikurangi empat, di mana pulsa aktif?
+Sekarang coba gabungkan dua operasi. Dulu pulsa aktif saat bagian dalam kurung dari nol sampai dua. Kalau isinya dua t dikurangi empat, di detik berapa pulsa mulai dan berakhir?
 
 ## S21
 
-Tulis syarat aktif dalam satu baris. Nol kurang dari atau sama dengan dua t dikurangi empat, dan dua t dikurangi empat kurang dari atau sama dengan dua.
+Mulai dengan syarat pulsa acuan. Bagian dalam kurung harus berada di antara nol dan dua. Dengan menulis syarat itu, kita bisa mencari kedua waktu sekaligus.
 
 ## S22
 
-Tambahkan empat ke ketiga ruas. Nol menjadi empat, dua t dikurangi empat menjadi dua t, dan dua menjadi enam.
+Tambahkan empat pada ketiga bagian. Batas bawah menjadi empat, bagian tengah menjadi dua t, dan batas atas menjadi enam.
 
 ## S23
 
-Bagi semuanya dengan dua. Kita dapat batas dua dan tiga. Karena pembaginya positif, arah kedua tanda pertidaksamaan tetap.
+Sekarang bagi ketiganya dengan dua. Kita dapat batas dua dan tiga detik. Karena kita membagi dengan bilangan positif, tanda pertidaksamaannya tetap menghadap arah yang sama.
 
 ## S24
 
-Pulsa kini aktif dari dua sampai tiga detik. Kita bisa cek ujungnya. Jika t dua, argumennya nol. Jika t tiga, argumennya dua.
+Cek hasilnya langsung pada rumus. Saat t dua detik, bagian dalam kurung bernilai nol. Saat t tiga detik, nilainya dua. Jadi tepi barunya benar di dua dan tiga detik.
 
 ## S25
 
-Faktorkan dua, lalu baca hasilnya. Kalau kita mulai dari grafik asli, rapatkan lebih dulu dengan x dari dua t, kemudian geser hasil rapatan dua detik ke kanan.
+Kita juga bisa membaca rumusnya sebagai dua kali buka kurung, t kurang dua, tutup kurung. Mulai dari pulsa awal, rapatkan dulu waktunya dengan x dari dua t. Setelah itu, geser pulsa yang sudah rapat dua detik ke kanan.
 
 ## S26
 
-Untuk x dari a t ditambah b, ambil waktu lama yang ingin kamu lacak. Kurangi b, lalu bagi dengan a. Rumus ini berlaku saat a tidak nol.
+Kalau bentuknya a kali t ditambah b, ambil waktu lama yang ingin dipindahkan. Kurangi dengan b, lalu bagi dengan a. Cara ini berlaku selama a tidak nol.
 
 ## S27
 
-Giliran kamu. Tulis waktu baru untuk dua tepi dari pulsa awal. Lalu tandai tepi mana yang muncul lebih dulu setelah dibalik.
+Sekarang giliranmu. Untuk x dari satu kurang t, cari posisi baru tepi yang awalnya di detik nol dan detik dua. Tepi mana yang muncul lebih dulu?
 
 ## S28
 
-Jika isi kurung nol, t sama dengan satu. Jika isi kurung dua, t sama dengan minus satu. Jadi tepi asal dua detik sekarang muncul lebih dulu.
+Jika bagian dalam kurung nol, waktu barunya satu detik. Jika bagian dalam kurung dua, waktu barunya minus satu detik. Jadi tepi yang tadinya di dua detik sekarang muncul lebih dulu.
 
 ## S29
 
-Urutkan posisi baru dari kiri ke kanan. Hasilnya aktif dari minus satu sampai satu detik. Tingginya tetap satu volt karena pengalinya satu.
+Urutkan dari kiri ke kanan. Pulsa aktif dari minus satu sampai satu detik. Tingginya masih satu volt karena kita hanya mengubah waktu.
 
 ## S30
 
-Sebelum menggambar, pilih titik perubahan, hitung posisi baru, lalu susun kembali grafiknya. Coba metode yang sama pada sinyal tanjakan. Di pertemuan berikutnya kita akan menguji sifat sistem yang mengolah sinyal ini.
-
+Ingat langkahnya. Tandai titik penting, cari waktu barunya, lalu gambar kembali sesuai urutan. Coba dengan grafik tanjakan. Di pertemuan berikutnya, kita akan melihat apa yang dilakukan sistem terhadap sinyal ini.
