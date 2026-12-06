@@ -1,0 +1,19 @@
+{
+  "episode_id": "SL-EP03",
+  "state": "BUILDING",
+  "last_valid_state": "PLANNED",
+  "phase": "BUILD",
+  "rules_revision": "1a31ac3da3ea5a5e7d5a4d6c15d265948c93b4b3",
+  "scene_count": 25,
+  "frames": 10700.0,
+  "fps": 30,
+  "duration_seconds": 356.6666666666667,
+  "preview_candidate_fingerprint": "e2eb486c0c5fc2301c2a002302ff12ef867931725ebbff663963c51a98670ac3",
+  "qa": [
+    "TypeScript lulus",
+    "25 FLAC lossless terverifikasi terhadap WAV PCM",
+    "Jeda latihan delapan detik terverifikasi pada timeline",
+    "Sinkron per kalimat memakai estimasi proporsional"
+  ],
+  "blocker": "Chrome desktop tidak dapat mengakses server Studio dari sesi ini. Perlu review playback dan sinkronisasi audio-visual di Studio."
+}

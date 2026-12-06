@@ -1,0 +1,522 @@
+[
+  {
+    "file": "S01.flac",
+    "speech": 400,
+    "frames": 408,
+    "captions": [
+      {
+        "start": 0,
+        "end": 150,
+        "text": "Bayangkan dua masukan, masing-masing nol koma tujuh lima volt."
+      },
+      {
+        "start": 150,
+        "end": 225,
+        "text": "Sendiri-sendiri keduanya lolos."
+      },
+      {
+        "start": 225,
+        "end": 400,
+        "text": "Saat dijumlah sebelum penguat, keluarannya justru berhenti di satu volt."
+      }
+    ]
+  },
+  {
+    "file": "S02.flac",
+    "speech": 362,
+    "frames": 370,
+    "captions": [
+      {
+        "start": 0,
+        "end": 68,
+        "text": "Model kita disebut saturasi."
+      },
+      {
+        "start": 68,
+        "end": 223,
+        "text": "Di antara minus satu dan satu volt, keluaran mengikuti masukan."
+      },
+      {
+        "start": 223,
+        "end": 362,
+        "text": "Di luar rentang itu, nilainya berhenti di batas terdekat."
+      }
+    ]
+  },
+  {
+    "file": "S03.flac",
+    "speech": 324,
+    "frames": 332,
+    "captions": [
+      {
+        "start": 0,
+        "end": 161,
+        "text": "Sebuah sistem mengubah isyarat masukan menjadi isyarat keluaran."
+      },
+      {
+        "start": 161,
+        "end": 324,
+        "text": "Kita beri nama masukan x, keluaran y, dan aturan pengolahannya T."
+      }
+    ]
+  },
+  {
+    "file": "S04.flac",
+    "speech": 335,
+    "frames": 343,
+    "captions": [
+      {
+        "start": 0,
+        "end": 112,
+        "text": "Penguat ideal dua kali membaca sampel sekarang."
+      },
+      {
+        "start": 112,
+        "end": 335,
+        "text": "Kalau masukannya tiga volt pada indeks nol, keluaran pada indeks yang sama menjadi enam volt."
+      }
+    ]
+  },
+  {
+    "file": "S05.flac",
+    "speech": 362,
+    "frames": 370,
+    "captions": [
+      {
+        "start": 0,
+        "end": 201,
+        "text": "Untuk menunda satu sampel, keluaran sekarang mengambil masukan satu langkah sebelumnya."
+      },
+      {
+        "start": 201,
+        "end": 362,
+        "text": "Sampel yang masuk pada indeks nol muncul di keluaran pada indeks satu."
+      }
+    ]
+  },
+  {
+    "file": "S06.flac",
+    "speech": 377,
+    "frames": 385,
+    "captions": [
+      {
+        "start": 0,
+        "end": 123,
+        "text": "Ada beberapa cara untuk memeriksa aturan pengolahan."
+      },
+      {
+        "start": 123,
+        "end": 377,
+        "text": "Kita akan menggabungkan masukan, menggeser waktu, memeriksa indeks yang dibaca, dan melihat batas keluaran."
+      }
+    ]
+  },
+  {
+    "file": "S07.flac",
+    "speech": 448,
+    "frames": 456,
+    "captions": [
+      {
+        "start": 0,
+        "end": 355,
+        "text": "Sistem linear harus menghasilkan hal yang sama jika kita menggabungkan masukan dulu, atau mengolah masing-masing masukan dulu lalu menggabungkan keluarannya."
+      },
+      {
+        "start": 355,
+        "end": 448,
+        "text": "Ini berlaku untuk semua sinyal dan bobot."
+      }
+    ]
+  },
+  {
+    "file": "S08.flac",
+    "speech": 364,
+    "frames": 372,
+    "captions": [
+      {
+        "start": 0,
+        "end": 160,
+        "text": "Ambil dua masukan tetap, masing-masing nol koma tujuh lima volt."
+      },
+      {
+        "start": 160,
+        "end": 197,
+        "text": "Jumlahkan dulu."
+      },
+      {
+        "start": 197,
+        "end": 364,
+        "text": "Satu koma lima volt melewati saturasi dan keluar sebagai satu volt."
+      }
+    ]
+  },
+  {
+    "file": "S09.flac",
+    "speech": 356,
+    "frames": 364,
+    "captions": [
+      {
+        "start": 0,
+        "end": 96,
+        "text": "Sekarang proses keduanya satu per satu."
+      },
+      {
+        "start": 96,
+        "end": 208,
+        "text": "Masing-masing tetap nol koma tujuh lima volt."
+      },
+      {
+        "start": 208,
+        "end": 356,
+        "text": "Saat hasilnya dijumlah, kita memperoleh satu koma lima volt."
+      }
+    ]
+  },
+  {
+    "file": "S10.flac",
+    "speech": 333,
+    "frames": 341,
+    "captions": [
+      {
+        "start": 0,
+        "end": 87,
+        "text": "Dua jalur kita memberi hasil berbeda."
+      },
+      {
+        "start": 87,
+        "end": 333,
+        "text": "Satu contoh yang melanggar superposisi sudah cukup untuk menyatakan bahwa sistem saturasi ini nonlinear."
+      }
+    ]
+  },
+  {
+    "file": "S11.flac",
+    "speech": 448,
+    "frames": 456,
+    "captions": [
+      {
+        "start": 0,
+        "end": 130,
+        "text": "Sebaliknya, penguat dua kali bisa kita buktikan linear."
+      },
+      {
+        "start": 130,
+        "end": 213,
+        "text": "Kalikan jumlah berbobot dengan dua."
+      },
+      {
+        "start": 213,
+        "end": 448,
+        "text": "Distribusikan angka dua ke tiap suku, dan hasilnya sama dengan menguatkan masing-masing lebih dulu."
+      }
+    ]
+  },
+  {
+    "file": "S12.flac",
+    "speech": 433,
+    "frames": 441,
+    "captions": [
+      {
+        "start": 0,
+        "end": 164,
+        "text": "Untuk uji invariansi waktu, gunakan sistem yang sama di dua jalur."
+      },
+      {
+        "start": 164,
+        "end": 281,
+        "text": "Jalur pertama menunda masukan sebelum diproses."
+      },
+      {
+        "start": 281,
+        "end": 433,
+        "text": "Jalur kedua memproses masukan asli, lalu menunda keluarannya."
+      }
+    ]
+  },
+  {
+    "file": "S13.flac",
+    "speech": 425,
+    "frames": 433,
+    "captions": [
+      {
+        "start": 0,
+        "end": 120,
+        "text": "Contohnya, keluaran sama dengan n kali x dari n."
+      },
+      {
+        "start": 120,
+        "end": 188,
+        "text": "Pakai impuls satuan di nol."
+      },
+      {
+        "start": 188,
+        "end": 425,
+        "text": "Karena satu-satunya sampel bukan nol ada di indeks nol, hasil perkaliannya nol di semua indeks."
+      }
+    ]
+  },
+  {
+    "file": "S14.flac",
+    "speech": 408,
+    "frames": 416,
+    "captions": [
+      {
+        "start": 0,
+        "end": 89,
+        "text": "Sekarang geser masukan satu langkah."
+      },
+      {
+        "start": 89,
+        "end": 171,
+        "text": "Nilai satu berada di indeks satu."
+      },
+      {
+        "start": 171,
+        "end": 408,
+        "text": "Saat sistem mengalikan dengan indeks itu, keluarannya justru memiliki satu batang bernilai satu."
+      }
+    ]
+  },
+  {
+    "file": "S15.flac",
+    "speech": 418,
+    "frames": 426,
+    "captions": [
+      {
+        "start": 0,
+        "end": 138,
+        "text": "Jika kita menunda keluaran asli, semua sampel tetap nol."
+      },
+      {
+        "start": 138,
+        "end": 182,
+        "text": "Lihat indeks satu."
+      },
+      {
+        "start": 182,
+        "end": 334,
+        "text": "Jalur pertama memberi satu, sedangkan jalur kedua memberi nol."
+      },
+      {
+        "start": 334,
+        "end": 418,
+        "text": "Sistem ini berubah terhadap waktu."
+      }
+    ]
+  },
+  {
+    "file": "S16.flac",
+    "speech": 416,
+    "frames": 424,
+    "captions": [
+      {
+        "start": 0,
+        "end": 188,
+        "text": "Perhatikan bahwa mengalikan sinyal dengan indeks masih mengikuti superposisi."
+      },
+      {
+        "start": 188,
+        "end": 316,
+        "text": "Contoh ini linear, tetapi gagal pada uji pergeseran."
+      },
+      {
+        "start": 316,
+        "end": 416,
+        "text": "Kedua sifat memang diuji secara terpisah."
+      }
+    ]
+  },
+  {
+    "file": "S17.flac",
+    "speech": 391,
+    "frames": 399,
+    "captions": [
+      {
+        "start": 0,
+        "end": 153,
+        "text": "Sistem tanpa memori memakai sampel pada indeks sekarang saja."
+      },
+      {
+        "start": 153,
+        "end": 246,
+        "text": "Penguat dua kali memenuhi syarat itu."
+      },
+      {
+        "start": 246,
+        "end": 391,
+        "text": "Penunda membaca sampel yang lebih lama, jadi punya memori."
+      }
+    ]
+  },
+  {
+    "file": "S18.flac",
+    "speech": 435,
+    "frames": 443,
+    "captions": [
+      {
+        "start": 0,
+        "end": 197,
+        "text": "Kausal berarti keluaran sekarang bisa dihitung dari masukan sekarang dan masa lalu."
+      },
+      {
+        "start": 197,
+        "end": 435,
+        "text": "Aturan yang membaca sampel berikutnya membutuhkan nilai yang belum tiba pada pemrosesan waktu nyata."
+      }
+    ]
+  },
+  {
+    "file": "S19.flac",
+    "speech": 421,
+    "frames": 429,
+    "captions": [
+      {
+        "start": 0,
+        "end": 183,
+        "text": "Rata-rata dua sampel ini memakai nilai sekarang dan satu sampel sebelumnya."
+      },
+      {
+        "start": 183,
+        "end": 299,
+        "text": "Kita bisa menghitungnya saat data sekarang tiba."
+      },
+      {
+        "start": 299,
+        "end": 421,
+        "text": "Sampel sebelumnya membuat sistem ini punya memori."
+      }
+    ]
+  },
+  {
+    "file": "S20.flac",
+    "speech": 502,
+    "frames": 510,
+    "captions": [
+      {
+        "start": 0,
+        "end": 162,
+        "text": "Sekarang asumsikan besar masukan dibatasi oleh M di semua indeks."
+      },
+      {
+        "start": 162,
+        "end": 308,
+        "text": "Gunakan pertidaksamaan segitiga untuk rata-rata dua sampel."
+      },
+      {
+        "start": 308,
+        "end": 502,
+        "text": "Masing-masing suku paling besar M, sehingga akhirnya keluaran juga dibatasi M."
+      }
+    ]
+  },
+  {
+    "file": "S21.flac",
+    "speech": 379,
+    "frames": 387,
+    "captions": [
+      {
+        "start": 0,
+        "end": 103,
+        "text": "Bandingkan dengan aturan n kali x dari n."
+      },
+      {
+        "start": 103,
+        "end": 168,
+        "text": "Beri masukan konstan satu."
+      },
+      {
+        "start": 168,
+        "end": 379,
+        "text": "Masukannya terbatas, tetapi besar keluarannya bertambah tanpa batas saat n membesar."
+      }
+    ]
+  },
+  {
+    "file": "S22.flac",
+    "speech": 454,
+    "frames": 694,
+    "captions": [
+      {
+        "start": 0,
+        "end": 55,
+        "text": "Sekarang giliran kamu."
+      },
+      {
+        "start": 55,
+        "end": 341,
+        "text": "Dari aturan dua kali sampel sebelumnya, tentukan linearitas, invariansi waktu, kausalitas, memori, dan stabilitas."
+      },
+      {
+        "start": 341,
+        "end": 454,
+        "text": "Ambil waktu sebentar untuk mencatat alasanmu."
+      }
+    ]
+  },
+  {
+    "file": "S23.flac",
+    "speech": 529,
+    "frames": 537,
+    "captions": [
+      {
+        "start": 0,
+        "end": 161,
+        "text": "Penguatan dan penundaan satu sampel sama-sama mengikuti superposisi."
+      },
+      {
+        "start": 161,
+        "end": 399,
+        "text": "Kalau masukan ditunda sembarang k sampel, keluarannya menjadi dua kali x pada n kurang satu kurang k."
+      },
+      {
+        "start": 399,
+        "end": 529,
+        "text": "Menunda keluaran langsung juga memberi hasil yang sama."
+      }
+    ]
+  },
+  {
+    "file": "S24.flac",
+    "speech": 456,
+    "frames": 464,
+    "captions": [
+      {
+        "start": 0,
+        "end": 114,
+        "text": "Sampel yang dipakai berasal dari masa lalu."
+      },
+      {
+        "start": 114,
+        "end": 217,
+        "text": "Jadi sistemnya kausal dan punya memori."
+      },
+      {
+        "start": 217,
+        "end": 382,
+        "text": "Kalau besar masukan dibatasi M, besar keluaran dibatasi dua M."
+      },
+      {
+        "start": 382,
+        "end": 456,
+        "text": "Maka sistem ini BIBO stabil."
+      }
+    ]
+  },
+  {
+    "file": "S25.flac",
+    "speech": 492,
+    "frames": 500,
+    "captions": [
+      {
+        "start": 0,
+        "end": 217,
+        "text": "Tulis satu alasan untuk tiap sifat, lalu coba ubah penundanya menjadi satu sampel lebih awal."
+      },
+      {
+        "start": 217,
+        "end": 492,
+        "text": "Pertemuan berikutnya, kita akan memakai linearitas dan invariansi waktu untuk memahami respons sistem terhadap impuls."
+      }
+    ]
+  }
+]

@@ -1,0 +1,557 @@
+{
+  "episode_id": "SL-EP03",
+  "topic": "Sistem dan sifatnya",
+  "rules_revision": "1a31ac3da3ea5a5e7d5a4d6c15d265948c93b4b3",
+  "config": {
+    "type": "explainer",
+    "platform": "youtube",
+    "language": "id-ID",
+    "audience": "Mahasiswa Teknik Elektro",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "max_duration_seconds": 600,
+    "storytelling": "phenomenon-system-model-tests-application",
+    "theme": {
+      "style": "grafik teknis animasi vektor",
+      "colors": [
+        "#14213d",
+        "#fca311",
+        "#ffffff"
+      ],
+      "typography": "sans-serif",
+      "imagery": "grafik analitik dan diagram SVG orisinal",
+      "motion": "animasi berbasis frame mengikuti narasi",
+      "layout": "sekitar 30% poin dan data, 70% grafik, area subtitel terpisah"
+    },
+    "audio": {
+      "tts_provider": "Supertonic-3 local M1",
+      "music": "none"
+    },
+    "subtitles": true,
+    "branding": {
+      "enabled": false
+    },
+    "assets": {
+      "provider": "React/SVG",
+      "reuse": true
+    },
+    "target_duration_seconds": 330
+  },
+  "status": "PLANNED",
+  "research": [
+    {
+      "kind": "fact",
+      "claim": "Linearitas, invariansi waktu, kausalitas, memori, dan stabilitas BIBO merupakan sifat sistem yang dapat diuji terpisah.",
+      "source": "https://ocw.mit.edu/courses/res-6-007-signals-and-systems-spring-2011/13f950129c8ddfd54c7c0d91edfd7d93_MITRES_6_007S11_lec03.pdf"
+    },
+    {
+      "kind": "assumption",
+      "claim": "Model saturasi ideal membatasi keluaran pada ±1 V, dengan gain satu pada daerah linear. Semua contoh lain memakai waktu diskrit."
+    },
+    {
+      "kind": "estimate",
+      "claim": "Target editorial 330 detik, disesuaikan durasi WAV dan jeda latihan 8 detik."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "SL-EP03-S01-01",
+      "group": "Saturasi",
+      "kind": "clip",
+      "on_screen_text": "Dua masukan kecil, satu puncak terpotong",
+      "narration": "Bayangkan dua masukan, masing-masing nol koma tujuh lima volt. Sendiri-sendiri keduanya lolos. Saat dijumlah sebelum penguat, keluarannya justru berhenti di satu volt.",
+      "detail": [
+        "Masukan 1,50 V",
+        "Keluaran 1,00 V"
+      ],
+      "visual": "Kurva transfer saturasi berlabel tegangan.",
+      "motion": "Sorot poin utama, lalu tampilkan panel atau penanda sesuai urutan penjelasan. Pertahankan grafik dan satuan saat hasil dibandingkan.",
+      "estimated_duration_seconds": 13,
+      "asset_ids": [
+        "technical-graphics",
+        "voice"
+      ]
+    },
+    {
+      "id": "SL-EP03-S01-02",
+      "group": "Saturasi",
+      "kind": "clip",
+      "on_screen_text": "Batas keluaran ±1 V",
+      "narration": "Model kita disebut saturasi. Di antara minus satu dan satu volt, keluaran mengikuti masukan. Di luar rentang itu, nilainya berhenti di batas terdekat.",
+      "detail": [
+        "y = sat(x)",
+        "Batas −1 V hingga +1 V"
+      ],
+      "visual": "Kurva transfer saturasi berlabel tegangan.",
+      "motion": "Sorot poin utama, lalu tampilkan panel atau penanda sesuai urutan penjelasan. Pertahankan grafik dan satuan saat hasil dibandingkan.",
+      "estimated_duration_seconds": 13,
+      "asset_ids": [
+        "technical-graphics",
+        "voice"
+      ]
+    },
+    {
+      "id": "SL-EP03-S02-01",
+      "group": "Peta masukan dan keluaran",
+      "kind": "block",
+      "on_screen_text": "y = T{x}",
+      "narration": "Sebuah sistem mengubah isyarat masukan menjadi isyarat keluaran. Kita beri nama masukan x, keluaran y, dan aturan pengolahannya T.",
+      "detail": [
+        "x[n]",
+        "T",
+        "y[n]"
+      ],
+      "visual": "Diagram blok SVG dengan label masukan, proses dan keluaran.",
+      "motion": "Sorot poin utama, lalu tampilkan panel atau penanda sesuai urutan penjelasan. Pertahankan grafik dan satuan saat hasil dibandingkan.",
+      "estimated_duration_seconds": 13,
+      "asset_ids": [
+        "technical-graphics",
+        "voice"
+      ]
+    },
+    {
+      "id": "SL-EP03-S02-02",
+      "group": "Peta masukan dan keluaran",
+      "kind": "block",
+      "on_screen_text": "Penguat · y[n] = 2x[n]",
+      "narration": "Penguat ideal dua kali membaca sampel sekarang. Kalau masukannya tiga volt pada indeks nol, keluaran pada indeks yang sama menjadi enam volt.",
+      "detail": [
+        "x[0] = 3 V",
+        "× 2",
+        "y[0] = 6 V"
+      ],
+      "visual": "Diagram blok SVG dengan label masukan, proses dan keluaran.",
+      "motion": "Sorot poin utama, lalu tampilkan panel atau penanda sesuai urutan penjelasan. Pertahankan grafik dan satuan saat hasil dibandingkan.",
+      "estimated_duration_seconds": 13,
+      "asset_ids": [
+        "technical-graphics",
+        "voice"
+      ]
+    },
+    {
+      "id": "SL-EP03-S02-03",
+      "group": "Peta masukan dan keluaran",
+      "kind": "block",
+      "on_screen_text": "Penunda · y[n] = x[n−1]",
+      "narration": "Untuk menunda satu sampel, keluaran sekarang mengambil masukan satu langkah sebelumnya. Sampel yang masuk pada indeks nol muncul di keluaran pada indeks satu.",
+      "detail": [
+        "x[0]",
+        "z⁻¹",
+        "y[1]"
+      ],
+      "visual": "Diagram blok SVG dengan label masukan, proses dan keluaran.",
+      "motion": "Sorot poin utama, lalu tampilkan panel atau penanda sesuai urutan penjelasan. Pertahankan grafik dan satuan saat hasil dibandingkan.",
+      "estimated_duration_seconds": 13,
+      "asset_ids": [
+        "technical-graphics",
+        "voice"
+      ]
+    },
+    {
+      "id": "SL-EP03-S02-04",
+      "group": "Peta masukan dan keluaran",
+      "kind": "compare",
+      "on_screen_text": "Perubahan yang kita uji",
+      "narration": "Ada beberapa cara untuk memeriksa aturan pengolahan. Kita akan menggabungkan masukan, menggeser waktu, memeriksa indeks yang dibaca, dan melihat batas keluaran.",
+      "detail": [
+        "Gabungkan atau geser masukan",
+        "Periksa indeks dan amplitudo"
+      ],
+      "visual": "Dua panel rumus atau hasil uji dengan label urutan baca.",
+      "motion": "Sorot poin utama, lalu tampilkan panel atau penanda sesuai urutan penjelasan. Pertahankan grafik dan satuan saat hasil dibandingkan.",
+      "estimated_duration_seconds": 13,
+      "asset_ids": [
+        "technical-graphics",
+        "voice"
+      ]
+    },
+    {
+      "id": "SL-EP03-S03-01",
+      "group": "Linearitas",
+      "kind": "compare",
+      "on_screen_text": "Superposisi",
+      "narration": "Sistem linear harus menghasilkan hal yang sama jika kita menggabungkan masukan dulu, atau mengolah masing-masing masukan dulu lalu menggabungkan keluarannya. Ini berlaku untuk semua sinyal dan bobot.",
+      "detail": [
+        "T{a x₁ + b x₂}",
+        "a T{x₁} + b T{x₂}"
+      ],
+      "visual": "Dua panel rumus atau hasil uji dengan label urutan baca.",
+      "motion": "Sorot poin utama, lalu tampilkan panel atau penanda sesuai urutan penjelasan. Pertahankan grafik dan satuan saat hasil dibandingkan.",
+      "estimated_duration_seconds": 13,
+      "asset_ids": [
+        "technical-graphics",
+        "voice"
+      ]
+    },
+    {
+      "id": "SL-EP03-S03-02",
+      "group": "Linearitas",
+      "kind": "compare",
+      "on_screen_text": "Tambah dulu → 1,00 V",
+      "narration": "Ambil dua masukan tetap, masing-masing nol koma tujuh lima volt. Jumlahkan dulu. Satu koma lima volt melewati saturasi dan keluar sebagai satu volt.",
+      "detail": [
+        "0,75 + 0,75 = 1,50 V",
+        "sat(1,50) = 1,00 V"
+      ],
+      "visual": "Dua panel rumus atau hasil uji dengan label urutan baca.",
+      "motion": "Sorot poin utama, lalu tampilkan panel atau penanda sesuai urutan penjelasan. Pertahankan grafik dan satuan saat hasil dibandingkan.",
+      "estimated_duration_seconds": 13,
+      "asset_ids": [
+        "technical-graphics",
+        "voice"
+      ]
+    },
+    {
+      "id": "SL-EP03-S03-03",
+      "group": "Linearitas",
+      "kind": "compare",
+      "on_screen_text": "Proses dulu → 1,50 V",
+      "narration": "Sekarang proses keduanya satu per satu. Masing-masing tetap nol koma tujuh lima volt. Saat hasilnya dijumlah, kita memperoleh satu koma lima volt.",
+      "detail": [
+        "sat(0,75) = 0,75 V",
+        "0,75 + 0,75 = 1,50 V"
+      ],
+      "visual": "Dua panel rumus atau hasil uji dengan label urutan baca.",
+      "motion": "Sorot poin utama, lalu tampilkan panel atau penanda sesuai urutan penjelasan. Pertahankan grafik dan satuan saat hasil dibandingkan.",
+      "estimated_duration_seconds": 13,
+      "asset_ids": [
+        "technical-graphics",
+        "voice"
+      ]
+    },
+    {
+      "id": "SL-EP03-S03-04",
+      "group": "Linearitas",
+      "kind": "compare",
+      "on_screen_text": "1,00 ≠ 1,50 → nonlinear",
+      "narration": "Dua jalur kita memberi hasil berbeda. Satu contoh yang melanggar superposisi sudah cukup untuk menyatakan bahwa sistem saturasi ini nonlinear.",
+      "detail": [
+        "Jumlahkan → saturasi: 1,00 V",
+        "Saturasi → jumlahkan: 1,50 V"
+      ],
+      "visual": "Dua panel rumus atau hasil uji dengan label urutan baca.",
+      "motion": "Sorot poin utama, lalu tampilkan panel atau penanda sesuai urutan penjelasan. Pertahankan grafik dan satuan saat hasil dibandingkan.",
+      "estimated_duration_seconds": 13,
+      "asset_ids": [
+        "technical-graphics",
+        "voice"
+      ]
+    },
+    {
+      "id": "SL-EP03-S03-05",
+      "group": "Linearitas",
+      "kind": "compare",
+      "on_screen_text": "T{a x₁ + b x₂} = aT{x₁} + bT{x₂}",
+      "narration": "Sebaliknya, penguat dua kali bisa kita buktikan linear. Kalikan jumlah berbobot dengan dua. Distribusikan angka dua ke tiap suku, dan hasilnya sama dengan menguatkan masing-masing lebih dulu.",
+      "detail": [
+        "2(a x₁ + b x₂)",
+        "a(2x₁) + b(2x₂)"
+      ],
+      "visual": "Dua panel rumus atau hasil uji dengan label urutan baca.",
+      "motion": "Sorot poin utama, lalu tampilkan panel atau penanda sesuai urutan penjelasan. Pertahankan grafik dan satuan saat hasil dibandingkan.",
+      "estimated_duration_seconds": 13,
+      "asset_ids": [
+        "technical-graphics",
+        "voice"
+      ]
+    },
+    {
+      "id": "SL-EP03-S04-01",
+      "group": "Invariansi waktu",
+      "kind": "compare",
+      "on_screen_text": "Geser 1 sampel, bandingkan dua jalur",
+      "narration": "Untuk uji invariansi waktu, gunakan sistem yang sama di dua jalur. Jalur pertama menunda masukan sebelum diproses. Jalur kedua memproses masukan asli, lalu menunda keluarannya.",
+      "detail": [
+        "T{x[n−1]}",
+        "y[n−1], dengan y = T{x}"
+      ],
+      "visual": "Dua panel rumus atau hasil uji dengan label urutan baca.",
+      "motion": "Sorot poin utama, lalu tampilkan panel atau penanda sesuai urutan penjelasan. Pertahankan grafik dan satuan saat hasil dibandingkan.",
+      "estimated_duration_seconds": 13,
+      "asset_ids": [
+        "technical-graphics",
+        "voice"
+      ]
+    },
+    {
+      "id": "SL-EP03-S04-02",
+      "group": "Invariansi waktu",
+      "kind": "stem",
+      "on_screen_text": "T{δ[n]} = 0",
+      "narration": "Contohnya, keluaran sama dengan n kali x dari n. Pakai impuls satuan di nol. Karena satu-satunya sampel bukan nol ada di indeks nol, hasil perkaliannya nol di semua indeks.",
+      "detail": [
+        "x[n] = δ[n]",
+        "y[n] = nδ[n] = 0"
+      ],
+      "visual": "Dua stem plot dengan indeks dan skala tetap.",
+      "motion": "Sorot poin utama, lalu tampilkan panel atau penanda sesuai urutan penjelasan. Pertahankan grafik dan satuan saat hasil dibandingkan.",
+      "estimated_duration_seconds": 13,
+      "asset_ids": [
+        "technical-graphics",
+        "voice"
+      ],
+      "stem": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "SL-EP03-S04-03",
+      "group": "Invariansi waktu",
+      "kind": "stem",
+      "on_screen_text": "T{δ[n−1]} = δ[n−1]",
+      "narration": "Sekarang geser masukan satu langkah. Nilai satu berada di indeks satu. Saat sistem mengalikan dengan indeks itu, keluarannya justru memiliki satu batang bernilai satu.",
+      "detail": [
+        "x[n−1] = δ[n−1]",
+        "nδ[n−1] = δ[n−1]"
+      ],
+      "visual": "Dua stem plot dengan indeks dan skala tetap.",
+      "motion": "Sorot poin utama, lalu tampilkan panel atau penanda sesuai urutan penjelasan. Pertahankan grafik dan satuan saat hasil dibandingkan.",
+      "estimated_duration_seconds": 13,
+      "asset_ids": [
+        "technical-graphics",
+        "voice"
+      ],
+      "stem": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "SL-EP03-S04-04",
+      "group": "Invariansi waktu",
+      "kind": "stem",
+      "on_screen_text": "Geser keluaran nol → tetap nol",
+      "narration": "Jika kita menunda keluaran asli, semua sampel tetap nol. Lihat indeks satu. Jalur pertama memberi satu, sedangkan jalur kedua memberi nol. Sistem ini berubah terhadap waktu.",
+      "detail": [
+        "Tunda masukan → nilai 1 pada n = 1",
+        "Tunda keluaran → nilai 0 pada n = 1"
+      ],
+      "visual": "Dua stem plot dengan indeks dan skala tetap.",
+      "motion": "Sorot poin utama, lalu tampilkan panel atau penanda sesuai urutan penjelasan. Pertahankan grafik dan satuan saat hasil dibandingkan.",
+      "estimated_duration_seconds": 13,
+      "asset_ids": [
+        "technical-graphics",
+        "voice"
+      ],
+      "stem": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "SL-EP03-S04-05",
+      "group": "Invariansi waktu",
+      "kind": "compare",
+      "on_screen_text": "n·x[n] linear dan berubah terhadap waktu",
+      "narration": "Perhatikan bahwa mengalikan sinyal dengan indeks masih mengikuti superposisi. Contoh ini linear, tetapi gagal pada uji pergeseran. Kedua sifat memang diuji secara terpisah.",
+      "detail": [
+        "Superposisi: lulus",
+        "Uji pergeseran: gagal"
+      ],
+      "visual": "Dua panel rumus atau hasil uji dengan label urutan baca.",
+      "motion": "Sorot poin utama, lalu tampilkan panel atau penanda sesuai urutan penjelasan. Pertahankan grafik dan satuan saat hasil dibandingkan.",
+      "estimated_duration_seconds": 13,
+      "asset_ids": [
+        "technical-graphics",
+        "voice"
+      ]
+    },
+    {
+      "id": "SL-EP03-S05-01",
+      "group": "Kausalitas, memori, dan BIBO",
+      "kind": "indices",
+      "on_screen_text": "Memori · apakah indeks selain n dipakai?",
+      "narration": "Sistem tanpa memori memakai sampel pada indeks sekarang saja. Penguat dua kali memenuhi syarat itu. Penunda membaca sampel yang lebih lama, jadi punya memori.",
+      "detail": [
+        "2x[n] → tanpa memori",
+        "x[n−1] → punya memori"
+      ],
+      "visual": "Garis indeks dengan penanda sampel yang dibaca.",
+      "motion": "Sorot poin utama, lalu tampilkan panel atau penanda sesuai urutan penjelasan. Pertahankan grafik dan satuan saat hasil dibandingkan.",
+      "estimated_duration_seconds": 13,
+      "asset_ids": [
+        "technical-graphics",
+        "voice"
+      ],
+      "indices": [
+        0,
+        -1
+      ]
+    },
+    {
+      "id": "SL-EP03-S05-02",
+      "group": "Kausalitas, memori, dan BIBO",
+      "kind": "indices",
+      "on_screen_text": "x[n+1] → nonkausal",
+      "narration": "Kausal berarti keluaran sekarang bisa dihitung dari masukan sekarang dan masa lalu. Aturan yang membaca sampel berikutnya membutuhkan nilai yang belum tiba pada pemrosesan waktu nyata.",
+      "detail": [
+        "n sekarang",
+        "n+1 masa depan"
+      ],
+      "visual": "Garis indeks dengan penanda sampel yang dibaca.",
+      "motion": "Sorot poin utama, lalu tampilkan panel atau penanda sesuai urutan penjelasan. Pertahankan grafik dan satuan saat hasil dibandingkan.",
+      "estimated_duration_seconds": 13,
+      "asset_ids": [
+        "technical-graphics",
+        "voice"
+      ],
+      "indices": [
+        1
+      ]
+    },
+    {
+      "id": "SL-EP03-S05-03",
+      "group": "Kausalitas, memori, dan BIBO",
+      "kind": "indices",
+      "on_screen_text": "Rata-rata dua sampel → kausal, punya memori",
+      "narration": "Rata-rata dua sampel ini memakai nilai sekarang dan satu sampel sebelumnya. Kita bisa menghitungnya saat data sekarang tiba. Sampel sebelumnya membuat sistem ini punya memori.",
+      "detail": [
+        "y[n] = (x[n] + x[n−1])/2",
+        "Baca n dan n−1"
+      ],
+      "visual": "Garis indeks dengan penanda sampel yang dibaca.",
+      "motion": "Sorot poin utama, lalu tampilkan panel atau penanda sesuai urutan penjelasan. Pertahankan grafik dan satuan saat hasil dibandingkan.",
+      "estimated_duration_seconds": 13,
+      "asset_ids": [
+        "technical-graphics",
+        "voice"
+      ],
+      "indices": [
+        -1,
+        0
+      ]
+    },
+    {
+      "id": "SL-EP03-S05-04",
+      "group": "Kausalitas, memori, dan BIBO",
+      "kind": "compare",
+      "on_screen_text": "BIBO · masukan terbatas → keluaran terbatas",
+      "narration": "Sekarang asumsikan besar masukan dibatasi oleh M di semua indeks. Gunakan pertidaksamaan segitiga untuk rata-rata dua sampel. Masing-masing suku paling besar M, sehingga akhirnya keluaran juga dibatasi M.",
+      "detail": [
+        "|x[n]| ≤ M",
+        "|y[n]| ≤ (M + M)/2 = M"
+      ],
+      "visual": "Dua panel rumus atau hasil uji dengan label urutan baca.",
+      "motion": "Sorot poin utama, lalu tampilkan panel atau penanda sesuai urutan penjelasan. Pertahankan grafik dan satuan saat hasil dibandingkan.",
+      "estimated_duration_seconds": 13,
+      "asset_ids": [
+        "technical-graphics",
+        "voice"
+      ]
+    },
+    {
+      "id": "SL-EP03-S05-05",
+      "group": "Kausalitas, memori, dan BIBO",
+      "kind": "compare",
+      "on_screen_text": "x[n] = 1 → y[n] = n → tidak BIBO",
+      "narration": "Bandingkan dengan aturan n kali x dari n. Beri masukan konstan satu. Masukannya terbatas, tetapi besar keluarannya bertambah tanpa batas saat n membesar.",
+      "detail": [
+        "|x[n]| = 1",
+        "|y[n]| = |n|"
+      ],
+      "visual": "Dua panel rumus atau hasil uji dengan label urutan baca.",
+      "motion": "Sorot poin utama, lalu tampilkan panel atau penanda sesuai urutan penjelasan. Pertahankan grafik dan satuan saat hasil dibandingkan.",
+      "estimated_duration_seconds": 13,
+      "asset_ids": [
+        "technical-graphics",
+        "voice"
+      ]
+    },
+    {
+      "id": "SL-EP03-S06-01",
+      "group": "Latihan",
+      "kind": "compare",
+      "on_screen_text": "Klasifikasikan y[n] = 2x[n−1]",
+      "narration": "Sekarang giliran kamu. Dari aturan dua kali sampel sebelumnya, tentukan linearitas, invariansi waktu, kausalitas, memori, dan stabilitas. Ambil waktu sebentar untuk mencatat alasanmu.",
+      "detail": [
+        "Linear? Invarian waktu?",
+        "Kausal? Punya memori? Stabil?"
+      ],
+      "visual": "Dua panel rumus atau hasil uji dengan label urutan baca.",
+      "motion": "Sorot poin utama, lalu tampilkan panel atau penanda sesuai urutan penjelasan. Pertahankan grafik dan satuan saat hasil dibandingkan.",
+      "estimated_duration_seconds": 13,
+      "asset_ids": [
+        "technical-graphics",
+        "voice"
+      ],
+      "pause": 8
+    },
+    {
+      "id": "SL-EP03-S06-02",
+      "group": "Latihan",
+      "kind": "compare",
+      "on_screen_text": "Linear dan invarian waktu",
+      "narration": "Penguatan dan penundaan satu sampel sama-sama mengikuti superposisi. Kalau masukan ditunda sembarang k sampel, keluarannya menjadi dua kali x pada n kurang satu kurang k. Menunda keluaran langsung juga memberi hasil yang sama.",
+      "detail": [
+        "T{x[n−k]} = 2x[n−1−k]",
+        "y[n−k] = 2x[n−k−1]"
+      ],
+      "visual": "Dua panel rumus atau hasil uji dengan label urutan baca.",
+      "motion": "Sorot poin utama, lalu tampilkan panel atau penanda sesuai urutan penjelasan. Pertahankan grafik dan satuan saat hasil dibandingkan.",
+      "estimated_duration_seconds": 13,
+      "asset_ids": [
+        "technical-graphics",
+        "voice"
+      ]
+    },
+    {
+      "id": "SL-EP03-S06-03",
+      "group": "Latihan",
+      "kind": "compare",
+      "on_screen_text": "Kausal · bermemori · BIBO stabil",
+      "narration": "Sampel yang dipakai berasal dari masa lalu. Jadi sistemnya kausal dan punya memori. Kalau besar masukan dibatasi M, besar keluaran dibatasi dua M. Maka sistem ini BIBO stabil.",
+      "detail": [
+        "Baca n−1",
+        "|y[n]| ≤ 2M"
+      ],
+      "visual": "Dua panel rumus atau hasil uji dengan label urutan baca.",
+      "motion": "Sorot poin utama, lalu tampilkan panel atau penanda sesuai urutan penjelasan. Pertahankan grafik dan satuan saat hasil dibandingkan.",
+      "estimated_duration_seconds": 13,
+      "asset_ids": [
+        "technical-graphics",
+        "voice"
+      ]
+    },
+    {
+      "id": "SL-EP03-S06-04",
+      "group": "Latihan",
+      "kind": "block",
+      "on_screen_text": "Pertemuan 4 · respons impuls LTI",
+      "narration": "Tulis satu alasan untuk tiap sifat, lalu coba ubah penundanya menjadi satu sampel lebih awal. Pertemuan berikutnya, kita akan memakai linearitas dan invariansi waktu untuk memahami respons sistem terhadap impuls.",
+      "detail": [
+        "δ[n]",
+        "LTI",
+        "h[n]"
+      ],
+      "visual": "Diagram blok SVG dengan label masukan, proses dan keluaran.",
+      "motion": "Sorot poin utama, lalu tampilkan panel atau penanda sesuai urutan penjelasan. Pertahankan grafik dan satuan saat hasil dibandingkan.",
+      "estimated_duration_seconds": 13,
+      "asset_ids": [
+        "technical-graphics",
+        "voice"
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "id": "technical-graphics",
+      "version": 1,
+      "relative_path": "src/studio.tsx",
+      "state": "planned"
+    },
+    {
+      "id": "voice",
+      "version": 1,
+      "relative_path": "public/audio",
+      "state": "planned"
+    }
+  ]
+}
