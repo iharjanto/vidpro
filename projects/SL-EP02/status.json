@@ -1,0 +1,16 @@
+{
+  "episode_id": "SL-EP02",
+  "state": "PLANNED",
+  "rules_revision": "1a31ac3da3ea5a5e7d5a4d6c15d265948c93b4b3",
+  "phase": "PLAN",
+  "target_duration_seconds": 330,
+  "scene_count": 30,
+  "drive_folder_id": "1X5XL0eZ2qYnD-cPnip_Z9dbVeanJ-MSJ",
+  "qa": [
+    "Config dan paket lolos validasi terhadap skema pada revisi VidPro",
+    "ID shot dan referensi aset konsisten",
+    "Durasi editorial 330 detik",
+    "Tujuh interval transformasi diperiksa secara analitik"
+  ],
+  "next_phase": "BUILD"
+}

@@ -1,0 +1,450 @@
+{
+  "episode_id": "SL-EP02",
+  "topic": "Operasi Isyarat",
+  "rules_revision": "1a31ac3da3ea5a5e7d5a4d6c15d265948c93b4b3",
+  "config": {
+    "type": "explainer",
+    "platform": "youtube",
+    "language": "id-ID",
+    "audience": "Mahasiswa Teknik Elektro",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "max_duration_seconds": 600,
+    "storytelling": "hook-context-analysis-conclusion-cta",
+    "theme": {
+      "style": "grafik teknis animasi vektor",
+      "colors": [
+        "#14213d",
+        "#fca311",
+        "#ffffff"
+      ],
+      "typography": "sans-serif",
+      "imagery": "grafik analitik dan diagram SVG orisinal",
+      "motion": "animasi berbasis frame mengikuti narasi",
+      "layout": "sekitar 30% poin dan data, 70% grafik, area subtitel terpisah"
+    },
+    "audio": {
+      "tts_provider": "Supertonic-3 local M1",
+      "music": "none"
+    },
+    "subtitles": true,
+    "branding": {
+      "enabled": false
+    },
+    "assets": {
+      "provider": "React/SVG",
+      "reuse": true
+    },
+    "target_duration_seconds": 330
+  },
+  "status": "PLANNED",
+  "research": [
+    {
+      "kind": "fact",
+      "claim": "Pergeseran, pembalikan dan skala waktu mengubah argumen isyarat. Titik acuan τ dipetakan ke (τ−b)/a untuk x(at+b), a≠0.",
+      "source": "https://mitocw.ups.edu.ec/resources/res-6-007-signals-and-systems-spring-2011/video-lectures/lecture-2-signals-and-systems-part-i/"
+    },
+    {
+      "kind": "fact",
+      "claim": "Pertemuan 2 mencakup operasi amplitudo, pergeseran dan pembalikan waktu, serta komposisi transformasi.",
+      "source": "https://github.com/iharjanto/vidpro/blob/storyboard/sistem-linear/docs/sistem-linear/STORYBOARD.md#sl-ep02"
+    },
+    {
+      "kind": "assumption",
+      "claim": "Pulsa analitik ideal bernilai 1 V pada [0,2] s (kedua tepi termasuk) dan 0 V di luar interval."
+    },
+    {
+      "kind": "estimate",
+      "claim": "Durasi editorial 330 detik. Timing final berasal dari WAV per shot dan jeda prediksi."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "SL-EP02-S01-01",
+      "on_screen_text": "2 detik, ke arah mana?",
+      "narration": "Pulsa sensor ini aktif dari nol sampai dua detik. Kalau di rumusnya muncul t dikurangi dua, ke mana pulsa ini pindah?",
+      "visual": "Pulsa [0,2] s dan dua kandidat posisi, tanpa jawaban.",
+      "motion": "Pada «ke mana», tampilkan dua panah arah.",
+      "estimated_duration_seconds": 11,
+      "asset_ids": [
+        "pulse-svg",
+        "voice"
+      ]
+    },
+    {
+      "id": "SL-EP02-S01-02",
+      "on_screen_text": "Tepi pulsa = titik jangkar",
+      "narration": "Pertemuan lalu kita membaca grafik sinyal. Kali ini kita ubah grafiknya. Untuk tahu hasilnya, kita akan melacak titik tempat sinyal berubah.",
+      "visual": "Pulsa acuan pada sumbu tetap.",
+      "motion": "Pada «tempat sinyal berubah», tandai dua tepi.",
+      "estimated_duration_seconds": 12,
+      "asset_ids": [
+        "pulse-svg",
+        "voice"
+      ]
+    },
+    {
+      "id": "SL-EP02-S02-01",
+      "on_screen_text": "Tinggi 1 V · lebar 2 s",
+      "narration": "Kita mulai dari pulsa satu volt. Di dalam interval nol sampai dua detik, grafiknya datar. Di luar interval itu, nilainya nol.",
+      "visual": "Grafik x(t) dengan garis ukur waktu dan tegangan.",
+      "motion": "Pada «satu volt» buka garis ukur vertikal, lalu tampilkan lebar.",
+      "estimated_duration_seconds": 11,
+      "asset_ids": [
+        "pulse-svg",
+        "voice"
+      ]
+    },
+    {
+      "id": "SL-EP02-S02-02",
+      "on_screen_text": "2x(t) → 2 V",
+      "narration": "Kalau seluruh sinyal kita kalikan dua, satu volt menjadi dua volt. Pilih satu titik di tengah pulsa, lalu lihat ke mana titik itu naik.",
+      "visual": "Overlay, titik pada t=1 s berpindah dari 1 ke 2 V.",
+      "motion": "Pada «dua volt», animasikan penanda vertikal.",
+      "estimated_duration_seconds": 10,
+      "asset_ids": [
+        "pulse-svg",
+        "voice"
+      ]
+    },
+    {
+      "id": "SL-EP02-S02-03",
+      "on_screen_text": "−x(t) → −1 V",
+      "narration": "Kalau dikali minus satu, titik satu volt turun ke minus satu volt pada waktu yang sama. Bayangkan sumbu waktu sebagai cerminnya.",
+      "visual": "Overlay x(t) dan −x(t), sumbu horizontal sebagai cermin.",
+      "motion": "Pada «cerminnya», sorot sumbu t dan tampilkan pulsa negatif.",
+      "estimated_duration_seconds": 10,
+      "asset_ids": [
+        "pulse-svg",
+        "voice"
+      ]
+    },
+    {
+      "id": "SL-EP02-S02-04",
+      "on_screen_text": "Tepi tetap 0 s dan 2 s",
+      "narration": "Bandingkan ketiganya. Tingginya bisa positif atau negatif, tetapi semua pulsa mulai dan berakhir pada waktu yang sama.",
+      "visual": "Tiga grafik kecil dengan skala sama dan garis vertikal sejajar.",
+      "motion": "Pada «waktu yang sama», sambungkan kedua tepi antar grafik.",
+      "estimated_duration_seconds": 9,
+      "asset_ids": [
+        "pulse-svg",
+        "voice"
+      ]
+    },
+    {
+      "id": "SL-EP02-S02-05",
+      "on_screen_text": "Di luar kurung → kalikan nilai",
+      "narration": "Kalau angka pengali berada di luar fungsi, kita ubah nilai vertikal pada setiap waktu. Nanti kita lihat apa yang terjadi jika angkanya masuk ke dalam kurung.",
+      "visual": "Papan rumus dengan pengali di luar kurung dan plot acuan tetap.",
+      "motion": "Pada «di luar fungsi», garis bawahi pengali dan sorot sumbu V.",
+      "estimated_duration_seconds": 10,
+      "asset_ids": [
+        "pulse-svg",
+        "voice"
+      ]
+    },
+    {
+      "id": "SL-EP02-S03-01",
+      "on_screen_text": "x(t−2) · mulai saat t−2=0",
+      "narration": "Sekarang kembali ke pertanyaan awal. Pulsa mulai ketika waktu yang dibaca oleh fungsi mencapai nol. Untuk t dikurangi dua, kapan itu terjadi?",
+      "visual": "Rumus dan kursor waktu yang dapat menunjukkan t dan t−2.",
+      "motion": "Pada «mencapai nol», sorot angka nol pada argumen.",
+      "estimated_duration_seconds": 11,
+      "asset_ids": [
+        "pulse-svg",
+        "voice"
+      ]
+    },
+    {
+      "id": "SL-EP02-S03-02",
+      "on_screen_text": "t−2=0 → t=2 s",
+      "narration": "Kalau t sama dengan dua detik, isi kurungnya nol. Jadi tepi awal yang dulu berada di nol sekarang berada di dua detik.",
+      "visual": "Peta jangkar 0→2 disertai overlay.",
+      "motion": "Pada «dua detik», tampilkan titik tujuan dan label.",
+      "estimated_duration_seconds": 10,
+      "asset_ids": [
+        "pulse-svg",
+        "voice"
+      ]
+    },
+    {
+      "id": "SL-EP02-S03-03",
+      "on_screen_text": "t−2=2 → t=4 s",
+      "narration": "Tepi yang satunya masuk saat isi kurung mencapai dua. Tambah dua pada kedua ruas. Kita dapat waktu empat detik.",
+      "visual": "Peta jangkar 2→4 dan manipulasi aljabar satu langkah.",
+      "motion": "Pada «empat detik», buka label tepi kedua.",
+      "estimated_duration_seconds": 10,
+      "asset_ids": [
+        "pulse-svg",
+        "voice"
+      ]
+    },
+    {
+      "id": "SL-EP02-S03-04",
+      "on_screen_text": "x(t−2) aktif pada [2,4] s",
+      "narration": "Tarik garis datar di antara kedua tepi baru. Sekarang kelihatan bahwa kita memperoleh pulsa yang sama, mundur dua detik pada garis waktu, sehingga muncul lebih lambat.",
+      "visual": "Pulsa acuan tipis, hasil di kanan, panah bertanda +2 s.",
+      "motion": "Pada «lebih lambat», tahan kedua grafik dan panah.",
+      "estimated_duration_seconds": 10,
+      "asset_ids": [
+        "pulse-svg",
+        "voice"
+      ]
+    },
+    {
+      "id": "SL-EP02-S03-05",
+      "on_screen_text": "x(t+2) aktif pada [−2,0] s",
+      "narration": "Coba ganti jadi t ditambah dua. Saat t minus dua, isi kurungnya sudah nol. Pulsa pun mulai dua detik lebih awal dan berakhir di nol.",
+      "visual": "Overlay dengan panah pergeseran kiri dan dua jangkar.",
+      "motion": "Pada «lebih awal», tampilkan hasil pada sisi kiri.",
+      "estimated_duration_seconds": 9,
+      "asset_ids": [
+        "pulse-svg",
+        "voice"
+      ]
+    },
+    {
+      "id": "SL-EP02-S03-06",
+      "on_screen_text": "x[n−2] → terlambat 2 sampel",
+      "narration": "Prinsipnya sama untuk sinyal diskrit. Kalau penanda semula muncul di indeks nol, pada x dari n dikurangi dua penandanya muncul di indeks dua. Satuannya sampel.",
+      "visual": "Stem plot impuls diskrit asli dan hasil.",
+      "motion": "Pada «indeks dua», tampilkan batang hasil tanpa menggeser kisi.",
+      "estimated_duration_seconds": 9,
+      "asset_ids": [
+        "stem-svg",
+        "voice"
+      ]
+    },
+    {
+      "id": "SL-EP02-S04-01",
+      "on_screen_text": "x(2t) · 2t=0 dan 2t=2",
+      "narration": "Apa yang terjadi kalau waktu di dalam kurung dikali dua? Kita cari lagi dua waktu ketika isi kurung sama dengan nol dan dua.",
+      "visual": "Overlay acuan dan papan 2t dengan dua persamaan jangkar.",
+      "motion": "Pada «nol dan dua», aktifkan kedua penanda acuan.",
+      "estimated_duration_seconds": 11,
+      "asset_ids": [
+        "pulse-svg",
+        "voice"
+      ]
+    },
+    {
+      "id": "SL-EP02-S04-02",
+      "on_screen_text": "x(2t) aktif pada [0,1] s",
+      "narration": "Tepi pertama tetap di nol. Tepi kedua sekarang berada di satu detik, sebab dua kali satu sama dengan dua. Jadi lebar pulsa tinggal satu detik.",
+      "visual": "Peta dua jangkar dan perbandingan lebar.",
+      "motion": "Pada «satu detik», sorot ujung dan beri garis ukur lebar.",
+      "estimated_duration_seconds": 11,
+      "asset_ids": [
+        "pulse-svg",
+        "voice"
+      ]
+    },
+    {
+      "id": "SL-EP02-S04-03",
+      "on_screen_text": "x(t/2) aktif pada [0,4] s",
+      "narration": "Kalau argumennya t dibagi dua, fungsi mencapai waktu dua ketika t sudah empat detik. Lebar pulsa menjadi dua kali lipat, dan tingginya tetap satu volt.",
+      "visual": "Pulsa acuan dan hasil regang dengan garis ukur.",
+      "motion": "Pada «empat detik», buka jangkar akhir dan tahan.",
+      "estimated_duration_seconds": 10,
+      "asset_ids": [
+        "pulse-svg",
+        "voice"
+      ]
+    },
+    {
+      "id": "SL-EP02-S04-04",
+      "on_screen_text": "x(−t) · 0→0 dan 2→−2",
+      "narration": "Untuk membalik waktu, kita cari kapan minus t bernilai nol dan kapan minus t bernilai dua. Tepi di nol tetap. Tepi di dua pindah ke minus dua.",
+      "visual": "Sumbu vertikal t=0 sebagai garis cermin.",
+      "motion": "Pada «minus dua», hubungkan jangkar 2 ke −2.",
+      "estimated_duration_seconds": 11,
+      "asset_ids": [
+        "pulse-svg",
+        "voice"
+      ]
+    },
+    {
+      "id": "SL-EP02-S04-05",
+      "on_screen_text": "Ujung akhir menjadi ujung awal",
+      "narration": "Pada pulsa persegi, pembalikan arah sulit terlihat. Coba gunakan tanjakan. Bagian tertinggi yang semula di kanan sekarang muncul di kiri, lalu grafik turun menuju nol.",
+      "visual": "Inset dua ramp 0–2 s dan −2–0 s dengan titik puncak 2 V.",
+      "motion": "Pada «tanjakan», buka inset. Pada «di kiri», sorot puncak hasil.",
+      "estimated_duration_seconds": 11,
+      "asset_ids": [
+        "pulse-svg",
+        "voice"
+      ]
+    },
+    {
+      "id": "SL-EP02-S04-06",
+      "on_screen_text": "Di dalam kurung → petakan waktu",
+      "narration": "Cek dua hal sebelum menggambar. Berapa jarak antara tepi baru? Lalu, apakah urutan titik berubah? Dengan dua cek ini, kita bisa membaca skala dan arah waktu.",
+      "visual": "Dua kartu kecil, contoh perapatan dan pembalikan.",
+      "motion": "Pada «jarak» tampilkan kurung ukur, lalu panah orientasi.",
+      "estimated_duration_seconds": 10,
+      "asset_ids": [
+        "pulse-svg",
+        "voice"
+      ]
+    },
+    {
+      "id": "SL-EP02-S05-01",
+      "on_screen_text": "x(2t−4) · prediksi kedua tepi",
+      "narration": "Sekarang coba gabungkan dua operasi. Pulsa asal aktif saat argumennya berada dari nol sampai dua. Kalau argumennya dua t dikurangi empat, di mana pulsa aktif?",
+      "visual": "Rumus dan grafik acuan tanpa hasil.",
+      "motion": "Setelah audio, tahan 6 detik dengan hitung mundur.",
+      "estimated_duration_seconds": 15,
+      "asset_ids": [
+        "pulse-svg",
+        "voice"
+      ]
+    },
+    {
+      "id": "SL-EP02-S05-02",
+      "on_screen_text": "0 ≤ 2t−4 ≤ 2",
+      "narration": "Tulis syarat aktif dalam satu baris. Nol kurang dari atau sama dengan dua t dikurangi empat, dan dua t dikurangi empat kurang dari atau sama dengan dua.",
+      "visual": "Papan tiga ruas, argumen ditandai dengan warna aksen.",
+      "motion": "Pada «satu baris», tampilkan seluruh pertidaksamaan.",
+      "estimated_duration_seconds": 11,
+      "asset_ids": [
+        "pulse-svg",
+        "voice"
+      ]
+    },
+    {
+      "id": "SL-EP02-S05-03",
+      "on_screen_text": "4 ≤ 2t ≤ 6",
+      "narration": "Tambahkan empat ke ketiga ruas. Nol menjadi empat, dua t dikurangi empat menjadi dua t, dan dua menjadi enam.",
+      "visual": "Aljabar bertahap di samping garis bilangan.",
+      "motion": "Pada «ketiga ruas», tampilkan +4 serentak di tiap ruas.",
+      "estimated_duration_seconds": 10,
+      "asset_ids": [
+        "pulse-svg",
+        "voice"
+      ]
+    },
+    {
+      "id": "SL-EP02-S05-04",
+      "on_screen_text": "2 ≤ t ≤ 3",
+      "narration": "Bagi semuanya dengan dua. Kita dapat batas dua dan tiga. Karena pembaginya positif, arah kedua tanda pertidaksamaan tetap.",
+      "visual": "Papan aljabar dan dua garis penanda pada grafik.",
+      "motion": "Pada «dua dan tiga», buka label waktu, lalu warna hasil.",
+      "estimated_duration_seconds": 10,
+      "asset_ids": [
+        "pulse-svg",
+        "voice"
+      ]
+    },
+    {
+      "id": "SL-EP02-S05-05",
+      "on_screen_text": "[2,3] s · lebar 1 s",
+      "narration": "Pulsa kini aktif dari dua sampai tiga detik. Kita bisa cek ujungnya. Jika t dua, argumennya nol. Jika t tiga, argumennya dua.",
+      "visual": "Plot dan tabel ringkas t→2t−4 yang terhubung ke kursor.",
+      "motion": "Pada setiap substitusi, pindahkan kursor ke tepi yang disebut.",
+      "estimated_duration_seconds": 12,
+      "asset_ids": [
+        "pulse-svg",
+        "voice"
+      ]
+    },
+    {
+      "id": "SL-EP02-S05-06",
+      "on_screen_text": "2t−4 = 2(t−2)",
+      "narration": "Faktorkan dua, lalu baca hasilnya. Kalau kita mulai dari grafik asli, rapatkan lebih dulu dengan x dari dua t, kemudian geser hasil rapatan dua detik ke kanan.",
+      "visual": "Tiga kurva sejajar x(t), x(2t), x(2(t−2)).",
+      "motion": "Pada «rapatkan» tampilkan baris kedua, lalu geser ke baris ketiga.",
+      "estimated_duration_seconds": 12,
+      "asset_ids": [
+        "pulse-svg",
+        "voice"
+      ]
+    },
+    {
+      "id": "SL-EP02-S05-07",
+      "on_screen_text": "t_baru = (τ−b)/a",
+      "narration": "Untuk x dari a t ditambah b, ambil waktu lama yang ingin kamu lacak. Kurangi b, lalu bagi dengan a. Rumus ini berlaku saat a tidak nol.",
+      "visual": "Peta τ→t dengan a dan b berlabel serta unit.",
+      "motion": "Pada «bagi dengan a», lengkapi persamaan dan tahan.",
+      "estimated_duration_seconds": 12,
+      "asset_ids": [
+        "pulse-svg",
+        "voice"
+      ]
+    },
+    {
+      "id": "SL-EP02-S06-01",
+      "on_screen_text": "x(−t+1) · tepinya di mana?",
+      "narration": "Giliran kamu. Tulis waktu baru untuk dua tepi dari pulsa awal. Lalu tandai tepi mana yang muncul lebih dulu setelah dibalik.",
+      "visual": "Pulsa acuan dan slot jawaban kosong.",
+      "motion": "Setelah audio, tahan 8 detik dengan hitung mundur.",
+      "estimated_duration_seconds": 15,
+      "asset_ids": [
+        "pulse-svg",
+        "voice"
+      ]
+    },
+    {
+      "id": "SL-EP02-S06-02",
+      "on_screen_text": "0→1 s · 2→−1 s",
+      "narration": "Jika isi kurung nol, t sama dengan satu. Jika isi kurung dua, t sama dengan minus satu. Jadi tepi asal dua detik sekarang muncul lebih dulu.",
+      "visual": "Peta jangkar silang dan dua penanda waktu.",
+      "motion": "Pada masing-masing jawaban, sorot pasangan jangkar terkait.",
+      "estimated_duration_seconds": 13,
+      "asset_ids": [
+        "pulse-svg",
+        "voice"
+      ]
+    },
+    {
+      "id": "SL-EP02-S06-03",
+      "on_screen_text": "x(−t+1) aktif pada [−1,1] s",
+      "narration": "Urutkan posisi baru dari kiri ke kanan. Hasilnya aktif dari minus satu sampai satu detik. Tingginya tetap satu volt karena pengalinya satu.",
+      "visual": "Pulsa final dan garis ukur tegangan.",
+      "motion": "Pada «minus satu sampai satu», warnai interval dan buka garis ukur.",
+      "estimated_duration_seconds": 12,
+      "asset_ids": [
+        "pulse-svg",
+        "voice"
+      ]
+    },
+    {
+      "id": "SL-EP02-S06-04",
+      "on_screen_text": "Ambil jangkar · petakan · gambar",
+      "narration": "Sebelum menggambar, pilih titik perubahan, hitung posisi baru, lalu susun kembali grafiknya. Coba metode yang sama pada sinyal tanjakan. Di pertemuan berikutnya kita akan menguji sifat sistem yang mengolah sinyal ini.",
+      "visual": "Tiga langkah ringkas dengan thumbnail ramp dan blok x→sistem→y.",
+      "motion": "Buka langkah mengikuti narasi. Pada «sifat sistem», tampilkan diagram blok berlabel.",
+      "estimated_duration_seconds": 12,
+      "asset_ids": [
+        "system-svg",
+        "voice"
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "id": "pulse-svg",
+      "version": 1,
+      "relative_path": "src/PulsePlot.tsx",
+      "state": "planned"
+    },
+    {
+      "id": "stem-svg",
+      "version": 1,
+      "relative_path": "src/StemPlot.tsx",
+      "state": "planned"
+    },
+    {
+      "id": "system-svg",
+      "version": 1,
+      "relative_path": "src/SystemDiagram.tsx",
+      "state": "planned"
+    },
+    {
+      "id": "voice",
+      "version": 1,
+      "relative_path": "public/audio/SL-EP02",
+      "state": "planned"
+    }
+  ]
+}
