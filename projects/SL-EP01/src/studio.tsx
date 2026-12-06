@@ -23,6 +23,105 @@ const emphasis: ReadonlyArray<readonly [number, string]> = [
   [.54,'Tₛ dibagi dua'], [.25,'0,5 / 0,0625 = 8'], [.40,'Coba hitung x[0], x[1], x[2]'],
 ];
 
+const teachingPoints: readonly (readonly string[])[] = [
+  [
+    "Satu besaran, dua representasi.",
+    "Bandingkan kurva dan nilai yang dicatat."
+  ],
+  [
+    "Kurva biru menunjukkan model tegangan.",
+    "Titik oranye menunjukkan waktu pencatatan."
+  ],
+  [
+    "Besaran yang diamati adalah tegangan.",
+    "Sumbu vertikal menggunakan satuan volt."
+  ],
+  [
+    "Waktu t dapat bernilai real.",
+    "Kurva memberi nilai di antara tanda sumbu."
+  ],
+  [
+    "Indeks n mengambil nilai bulat.",
+    "Setiap indeks menunjuk satu sampel."
+  ],
+  [
+    "Ts adalah selang antar sampel.",
+    "Jika Ts = 0,125 s, maka n = 2 berarti t = 0,250 s."
+  ],
+  [
+    "Nilai pecahan tetap bisa muncul.",
+    "Sampling memilih waktu evaluasi."
+  ],
+  [
+    "Amplitudo 2 V dan frekuensi 2 Hz.",
+    "Dua siklus berlangsung dalam satu detik."
+  ],
+  [
+    "Puncak +2 V dan lembah −2 V.",
+    "Selisih puncak ke puncak = 4 V."
+  ],
+  [
+    "f = 2 Hz memberi T = 0,5 s.",
+    "Ukur antara dua titik dengan fase sama."
+  ],
+  [
+    "n = 0 → t = 0 s",
+    "x[0] = 2 sin(0) = 0 V"
+  ],
+  [
+    "n = 1 → t = 0,125 s",
+    "x[1] = 2 sin(π/2) = 2 V"
+  ],
+  [
+    "n = 2 → t = 0,250 s",
+    "x[2] = 2 sin(π) = 0 V"
+  ],
+  [
+    "n = 3 → t = 0,375 s",
+    "x[3] = 2 sin(3π/2) = −2 V"
+  ],
+  [
+    "n: 0 · 1 · 2 · 3 · 4",
+    "x[n] (V): 0 · 2 · 0 · −2 · 0",
+    "Sampel n = 4 membuka siklus berikutnya."
+  ],
+  [
+    "Sebelum t = 0, nilainya 0.",
+    "Sesudah t = 0, nilainya tetap 1."
+  ],
+  [
+    "Tepi naik pada t = 0 s.",
+    "Tepi turun pada t = 1 s.",
+    "Lebar pulsa = 1 s."
+  ],
+  [
+    "δ[0] = 1",
+    "δ[n] = 0 untuk n ≠ 0."
+  ],
+  [
+    "Panah menandai lokasi impuls pada t = 0.",
+    "Angka 1 menyatakan luas total impuls."
+  ],
+  [
+    "Nilai awal = 2.",
+    "Kurva mendekati nol seiring waktu."
+  ],
+  [
+    "Periode T = 0,5 s.",
+    "Interval baru Ts = 0,0625 s.",
+    "Hitung T ÷ Ts sebelum jawaban muncul."
+  ],
+  [
+    "T ÷ Ts = 0,5 ÷ 0,0625 = 8.",
+    "Satu periode memuat indeks 0 sampai 7."
+  ],
+  [
+    "Gunakan Ts = 0,25 s.",
+    "Hitung pada t = 0; 0,25; 0,50 s.",
+    "Bandingkan ketiga sampel dengan kurva."
+  ]
+];
+
 const reveal = (frame:number, start:number, duration:number) =>
   interpolate(frame, [start,start+duration], [0,1], {
     extrapolateLeft:'clamp', extrapolateRight:'clamp', easing:Easing.out(Easing.cubic),
@@ -45,18 +144,18 @@ function Graph({kind, frame, focus, fps}:{kind:string;frame:number;focus:number;
   const special=/^s[0-3]$/.test(kind)?Number(kind[1]):-1;
   const isStudy=kind==='sample'||kind==='answer'||special>=0;
   const strokeReveal={pathLength:1,strokeDasharray:1,strokeDashoffset:isStudy?0:1-trace};
-  const tx=wave?(kind==='answer'?[0,.25,.5,.75,1]:[0,.125,.25,.375,.5,.625,.75,.875,1]):[-1,0,1,2,3];
+  const tx=wave?([0,.25,.5,.75,1]):[-1,0,1,2,3];
   const base=kind==='sample'||kind==='question'||kind==='answer'?theme.reference:blue;
   const work = kind==='step'?[[-1,0],[0,0],[0,1],[3,1]]:kind==='pulse'?[[-1,0],[0,0],[0,1],[1,1],[1,0],[3,0]]:pts.map(p=>[p*3,2*Math.exp(-p*4)]);
   const delta=kind==='impulse'||kind==='dirac';
-  return <svg width="1510" height="530" viewBox="0 0 1510 530" role="img" aria-label={kind}>
+  return <svg width="100%" height="auto" viewBox="0 0 1510 530" role="img" aria-label={kind}>
     <rect x="3" y="3" width="1495" height="520" rx="25" fill={theme.paper} stroke={grid} strokeWidth="3"/>
-    {[-2,-1,0,1,2].map(v=><g key={v}><line x1="128" x2="1388" y1={y(v)} y2={y(v)} stroke={v===0?navy:grid} strokeWidth={v===0?2:1}/><text x="104" y={y(v)+9} textAnchor="end" fontSize="24" fill={navy}>{v}</text></g>)}
-    {tx.map(v=><g key={v}><line x1={x(v)} x2={x(v)} y1="104" y2="474" stroke={grid}/><text x={x(v)} y="507" textAnchor="middle" fontSize="24" fill={navy}>{kind==='impulse'?v:String(v).replace('.',',')}</text></g>)}
-    <text x="47" y="74" fontSize="27" fontWeight="700" fill={navy}>{wave?'Tegangan (V)':'Amplitudo'}</text>
-    <text x="1465" y="507" fontSize="23" textAnchor="end" fill={navy}>{kind==='impulse'?'n':'t (s)'}</text>
+    {[-2,-1,0,1,2].map(v=><g key={v}><line x1="128" x2="1388" y1={y(v)} y2={y(v)} stroke={v===0?navy:grid} strokeWidth={v===0?2:1}/><text x="104" y={y(v)+9} textAnchor="end" fontSize="33" fill={navy}>{v}</text></g>)}
+    {tx.map(v=><g key={v}><line x1={x(v)} x2={x(v)} y1="104" y2="474" stroke={grid}/><text x={x(v)} y="507" textAnchor="middle" fontSize="33" fill={navy}>{kind==='impulse'?v:String(v).replace('.',',')}</text></g>)}
+    <text x="47" y="74" fontSize="34" fontWeight="700" fill={navy}>{wave?'Tegangan (V)':'Amplitudo'}</text>
+    <text x="1465" y="507" fontSize="29" textAnchor="end" fill={navy}>{kind==='impulse'?'n':'t (s)'}</text>
     {wave&&<polyline points={plot(pts.map(t=>[t,sine(t)]))} fill="none" stroke={base} strokeWidth="6" {...strokeReveal}/>}
-    {delta? <g>{kind==='impulse'&&tx.filter(t=>t!==0).map(t=><circle key={t} cx={x(t)} cy={y(0)} r="6" fill={amber}/>)}<line x1={x(0)} x2={x(0)} y1={y(0)} y2={y(1)} stroke={amber} strokeWidth="6"/>{kind==='dirac'?<><path d={'M '+(x(0)-11)+' '+(y(1)+16)+' L '+x(0)+' '+(y(1)-6)+' L '+(x(0)+11)+' '+(y(1)+16)+' Z'} fill={amber}/><text x={x(0)+30} y={y(1)} fill={amber} fontSize="28">Luas = 1</text></>:<circle cx={x(0)} cy={y(1)} r="10" fill={amber}/>}</g>:!wave&&<polyline points={plot(work)} stroke={blue} strokeWidth="6" fill="none" {...strokeReveal}/>}
+    {delta? <g>{kind==='impulse'&&tx.filter(t=>t!==0).map(t=><circle key={t} cx={x(t)} cy={y(0)} r="6" fill={amber}/>)}<line x1={x(0)} x2={x(0)} y1={y(0)} y2={y(1)} stroke={amber} strokeWidth="6"/>{kind==='dirac'?<><path d={'M '+(x(0)-11)+' '+(y(1)+16)+' L '+x(0)+' '+(y(1)-6)+' L '+(x(0)+11)+' '+(y(1)+16)+' Z'} fill={amber}/><text x={x(0)+30} y={y(1)} fill={amber} fontSize="35">Luas = 1</text></>:<circle cx={x(0)} cy={y(1)} r="10" fill={amber}/>}</g>:!wave&&<polyline points={plot(work)} stroke={blue} strokeWidth="6" fill="none" {...strokeReveal}/>}
     {showSamples&&Array.from({length:dots+1},(_,n)=>n).filter(n=>special<0||n<=special).map(n=>{
       const t=n/dots;
       const active=n===special;
@@ -72,7 +171,7 @@ function Graph({kind, frame, focus, fps}:{kind:string;frame:number;focus:number;
     {kind==='period'&&<g opacity={mark}>
       <line x1={x(0)} x2={x(.5)*mark+x(0)*(1-mark)} y1="66" y2="66" stroke={amber} strokeWidth="4"/>
       {[0,.5].map(t=><line key={t} x1={x(t)} x2={x(t)} y1="61" y2="93" stroke={amber} strokeWidth="4"/>)}
-      <text x={x(.25)} y="51" textAnchor="middle" fill={amber} fontSize="27">T = 0,5 s</text>
+      <text x={x(.25)} y="51" textAnchor="middle" fill={amber} fontSize="34">T = 0,5 s</text>
     </g>}
   </svg>;
 }
@@ -85,24 +184,30 @@ function LessonTitle({title}:{title:string}) {
     opacity:enter,translate:'0 '+20*(1-enter)+'px',scale:.98+.02*enter,transformOrigin:'left center'}}>{title}</h1>;
 }
 
-function TeachingCue({cue,focus,keyword,speechEnd}:{cue:Cue;focus:number;keyword:string;speechEnd:number}) {
+function TeachingCue({cue,focus,keyword,speechEnd,points}:{cue:Cue;focus:number;keyword:string;speechEnd:number;points:readonly string[]}) {
   const frame=useCurrentFrame();
   const {fps}=useVideoConfig();
   const enter=spring({frame:frame-focus,fps,config:theme.entrance});
   const exit=1-reveal(frame,cue.frames-fps*.22,fps*.22);
   const sweep=reveal(frame,focus+fps*.14,fps*.41);
   const questionHold=cue.kind==='question'&&frame>=speechEnd;
-  const note=reveal(frame,focus+fps*.22,fps*.42);
-  return <div style={{display:'flex',alignItems:'center',justifyContent:'center',gap:22,marginTop:12,minHeight:55,opacity:exit}}>
+  return <aside style={{boxSizing:'border-box',alignSelf:'center',padding:'30px 27px',minWidth:0,
+    background:theme.paper,border:'2px solid '+theme.grid,borderRadius:24,opacity:exit}}>
     <span style={{position:'relative',isolation:'isolate',fontVariantNumeric:'tabular-nums',
-      fontSize:32,fontWeight:700,color:amber,padding:'7px 17px',opacity:enter,
+      display:'inline-block',fontSize:33,fontWeight:700,color:amber,padding:'7px 13px',opacity:enter,
       translate:'0 '+(13*(1-enter)-6*(1-exit))+'px',scale:.96+.04*enter}}>
       <span style={{position:'absolute',inset:0,zIndex:-1,background:theme.highlight,borderRadius:12,
         scale:sweep+' 1',transformOrigin:'left center'}}/>
       {questionHold?'Waktu untuk menjawab: '+Math.ceil((cue.frames-frame)/fps)+' dtk':keyword}
     </span>
-    {cue.note&&cue.note!==keyword&&<span style={{fontSize:28,color:blue,opacity:note,translate:'0 '+8*(1-note)+'px'}}>{cue.note}</span>}
-  </div>;
+    <ul style={{margin:'24px 0 0',paddingLeft:34,display:'grid',gap:15}}>
+      {points.map((point,index)=>{
+        const show=reveal(frame,focus+fps*(.22+index*.46),fps*.42);
+        return <li key={point} style={{fontSize:33,lineHeight:1.24,opacity:show,translate:'0 '+10*(1-show)+'px',
+          fontVariantNumeric:'tabular-nums'}}>{point}</li>;
+      })}
+    </ul>
+  </aside>;
 }
 
 function Captions({captions}:{captions:Cue['captions']}) {
@@ -116,7 +221,7 @@ function Captions({captions}:{captions:Cue['captions']}) {
 function Plot({kind,focus}:{kind:string;focus:number}) {
   const frame=useCurrentFrame();
   const {fps}=useVideoConfig();
-  return <div style={{marginTop:31,alignSelf:'center'}}><Graph kind={kind} frame={frame} focus={focus} fps={fps}/></div>;
+  return <div style={{minWidth:0,alignSelf:'center'}}><Graph kind={kind} frame={frame} focus={focus} fps={fps}/></div>;
 }
 
 function Shot({cue,index}:{cue:Cue;index:number}) {
@@ -127,8 +232,11 @@ function Shot({cue,index}:{cue:Cue;index:number}) {
     color:navy,fontFamily:theme.font,padding:'62px 110px'}}>
     <div style={{fontSize:31,fontWeight:700,color:blue}}>Sistem Linear &middot; Pertemuan 1</div>
     <LessonTitle title={cue.title}/>
-    <Plot kind={cue.kind} focus={focus}/>
-    <TeachingCue cue={cue} focus={focus} keyword={keyword} speechEnd={speechEnd}/>
+    <div style={{display:'grid',gridTemplateColumns:'minmax(0,7fr) minmax(0,3fr)',gap:30,
+      position:'absolute',top:265,left:110,right:110,bottom:195}}>
+      <Plot kind={cue.kind} focus={focus}/>
+      <TeachingCue cue={cue} focus={focus} keyword={keyword} speechEnd={speechEnd} points={teachingPoints[index]}/>
+    </div>
     <Captions captions={cue.captions}/>
     <Audio src={staticFile('audio/'+cue.file)}/>
   </AbsoluteFill>;
