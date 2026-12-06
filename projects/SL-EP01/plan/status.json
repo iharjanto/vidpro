@@ -1,0 +1,13 @@
+{
+  "episode_id": "SL-EP01",
+  "state": "BUILDING",
+  "candidate_fingerprint": "faf64cbddca0dcb00badf8d64cb1911b4aa30e506c83282977690615c921d8c3",
+  "frames": 7277,
+  "fps": 30,
+  "qa": [
+    "TypeScript lulus",
+    "23 WAV cocok dengan timeline",
+    "Studio terkompilasi",
+    "Browser sesi tidak dapat menjangkau Studio lokal untuk memeriksa playback"
+  ]
+}

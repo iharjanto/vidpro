@@ -1,0 +1,27 @@
+{
+  "name": "remotion-episode-starter",
+  "private": true,
+  "version": "1.0.0",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "studio": "remotion studio src/studio.tsx",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.547",
+    "remotion": "4.0.547",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "typescript": "5.9.3"
+  },
+  "allowScripts": {
+    "esbuild@0.28.1": true
+  }
+}
+

@@ -1,0 +1,469 @@
+[
+  {
+    "kind": "scope",
+    "title": "Satu tegangan, dua tampilan",
+    "note": "x(t) = 2 sin(4πt) V",
+    "file": "S01.wav",
+    "frames": 249,
+    "captions": [
+      {
+        "start": 0,
+        "end": 249,
+        "text": "Pernah melihat gelombang yang mulus di osiloskop, tetapi saat datanya dibuka, yang muncul hanya deretan angka?"
+      }
+    ]
+  },
+  {
+    "kind": "sample",
+    "title": "Kurva dan sampel",
+    "note": "Batang oranye menunjukkan nilai pada waktu sampel",
+    "file": "S02.wav",
+    "frames": 283,
+    "captions": [
+      {
+        "start": 0,
+        "end": 150,
+        "text": "Kedua tampilan ini bisa berasal dari tegangan sensor yang sama."
+      },
+      {
+        "start": 150,
+        "end": 283,
+        "text": "Cara kita memilih titik waktu menentukan bentuk datanya."
+      }
+    ]
+  },
+  {
+    "kind": "scope",
+    "title": "Apa yang dibawa isyarat?",
+    "note": "",
+    "file": "S03.wav",
+    "frames": 310,
+    "captions": [
+      {
+        "start": 0,
+        "end": 116,
+        "text": "Isyarat membawa informasi tentang suatu besaran."
+      },
+      {
+        "start": 116,
+        "end": 310,
+        "text": "Di contoh kita, informasinya adalah tegangan sensor yang berubah terhadap waktu."
+      }
+    ]
+  },
+  {
+    "kind": "scope",
+    "title": "Waktu kontinu",
+    "note": "Sumbu horizontal menunjukkan waktu t dalam detik",
+    "file": "S04.wav",
+    "frames": 310,
+    "captions": [
+      {
+        "start": 0,
+        "end": 197,
+        "text": "Pada model waktu kontinu, kita bisa menanyakan nilai tegangan pada setiap waktu."
+      },
+      {
+        "start": 197,
+        "end": 310,
+        "text": "Termasuk waktu di antara dua tanda pada sumbu."
+      }
+    ]
+  },
+  {
+    "kind": "sample",
+    "title": "Waktu diskrit",
+    "note": "n = 0, 1, 2, …",
+    "file": "S05.wav",
+    "frames": 322,
+    "captions": [
+      {
+        "start": 0,
+        "end": 151,
+        "text": "Pada deret waktu diskrit, kita membaca nilai pada indeks bulat."
+      },
+      {
+        "start": 151,
+        "end": 322,
+        "text": "Nol untuk sampel pertama, satu untuk sampel berikutnya, dan seterusnya."
+      }
+    ]
+  },
+  {
+    "kind": "sample",
+    "title": "t = n × Ts",
+    "note": "Ts = interval sampel",
+    "file": "S06.wav",
+    "frames": 299,
+    "captions": [
+      {
+        "start": 0,
+        "end": 212,
+        "text": "Jika interval sampel kita sebut T S, waktu sampel ke n sama dengan n dikali T S."
+      },
+      {
+        "start": 212,
+        "end": 299,
+        "text": "Indeks n sendiri tidak bersatuan."
+      }
+    ]
+  },
+  {
+    "kind": "sample",
+    "title": "Sampel dan amplitudo",
+    "note": "",
+    "file": "S07.wav",
+    "frames": 301,
+    "captions": [
+      {
+        "start": 0,
+        "end": 104,
+        "text": "Mengambil sampel memilih waktu pengamatan."
+      },
+      {
+        "start": 104,
+        "end": 301,
+        "text": "Sampelnya tetap bisa memiliki amplitudo pecahan, misalnya satu koma empat volt."
+      }
+    ]
+  },
+  {
+    "kind": "scope",
+    "title": "Sinus 2 Hz",
+    "note": "x(t) = 2 sin(4πt) V",
+    "file": "S08.wav",
+    "frames": 266,
+    "captions": [
+      {
+        "start": 0,
+        "end": 82,
+        "text": "Sekarang kita gunakan satu contoh."
+      },
+      {
+        "start": 82,
+        "end": 266,
+        "text": "Tegangan berbentuk sinus, dengan amplitudo dua volt dan frekuensi dua hertz."
+      }
+    ]
+  },
+  {
+    "kind": "scope",
+    "title": "Amplitudo 2 V",
+    "note": "",
+    "file": "S09.wav",
+    "frames": 306,
+    "captions": [
+      {
+        "start": 0,
+        "end": 51,
+        "text": "Lihat sumbu vertikal."
+      },
+      {
+        "start": 51,
+        "end": 185,
+        "text": "Gelombang bergerak dari minus dua sampai plus dua volt."
+      },
+      {
+        "start": 185,
+        "end": 306,
+        "text": "Jarak dari garis tengah ke puncak adalah dua volt."
+      }
+    ]
+  },
+  {
+    "kind": "period",
+    "title": "Periode 0,5 s",
+    "note": "f = 2 Hz  ·  T = 1/f",
+    "file": "S10.wav",
+    "frames": 356,
+    "captions": [
+      {
+        "start": 0,
+        "end": 130,
+        "text": "Frekuensi dua hertz berarti dua putaran setiap detik."
+      },
+      {
+        "start": 130,
+        "end": 238,
+        "text": "Maka satu putaran memerlukan setengah detik."
+      },
+      {
+        "start": 238,
+        "end": 356,
+        "text": "Ukur dari satu titik ke titik yang fasenya sama."
+      }
+    ]
+  },
+  {
+    "kind": "s0",
+    "title": "n = 0",
+    "note": "t = 0 s   ·   x[0] = 0 V",
+    "file": "S11.wav",
+    "frames": 272,
+    "captions": [
+      {
+        "start": 0,
+        "end": 137,
+        "text": "Ambil satu sampel setiap nol koma satu dua lima detik."
+      },
+      {
+        "start": 137,
+        "end": 198,
+        "text": "Kita mulai di waktu nol."
+      },
+      {
+        "start": 198,
+        "end": 272,
+        "text": "Tegangan pertamanya nol volt."
+      }
+    ]
+  },
+  {
+    "kind": "s1",
+    "title": "n = 1",
+    "note": "t = 0,125 s   ·   x[1] = 2 V",
+    "file": "S12.wav",
+    "frames": 264,
+    "captions": [
+      {
+        "start": 0,
+        "end": 159,
+        "text": "Pada sampel berikutnya, waktu sudah berjalan seperempat periode."
+      },
+      {
+        "start": 159,
+        "end": 264,
+        "text": "Titiknya berada tepat di puncak, dua volt."
+      }
+    ]
+  },
+  {
+    "kind": "s2",
+    "title": "n = 2",
+    "note": "t = 0,250 s   ·   x[2] = 0 V",
+    "file": "S13.wav",
+    "frames": 249,
+    "captions": [
+      {
+        "start": 0,
+        "end": 153,
+        "text": "Setelah setengah periode, gelombang melintasi garis tengah lagi."
+      },
+      {
+        "start": 153,
+        "end": 249,
+        "text": "Jadi sampel ketiga kembali bernilai nol."
+      }
+    ]
+  },
+  {
+    "kind": "s3",
+    "title": "n = 3",
+    "note": "t = 0,375 s   ·   x[3] = −2 V",
+    "file": "S14.wav",
+    "frames": 226,
+    "captions": [
+      {
+        "start": 0,
+        "end": 165,
+        "text": "Setelah tiga perempat periode, sampel berada di lembah gelombang."
+      },
+      {
+        "start": 165,
+        "end": 226,
+        "text": "Nilainya minus dua volt."
+      }
+    ]
+  },
+  {
+    "kind": "sample",
+    "title": "x[n] = 0, 2, 0, −2, 0",
+    "note": "n      0      1      2      3      4  |  x[n] (V)      0      2      0     −2      0",
+    "file": "S15.wav",
+    "frames": 349,
+    "captions": [
+      {
+        "start": 0,
+        "end": 101,
+        "text": "Pada akhir periode, nilainya kembali nol."
+      },
+      {
+        "start": 101,
+        "end": 206,
+        "text": "Tanda batang menunjukkan nilai tiap sampel."
+      },
+      {
+        "start": 206,
+        "end": 349,
+        "text": "Sampel terakhir juga menjadi titik awal siklus berikutnya."
+      }
+    ]
+  },
+  {
+    "kind": "step",
+    "title": "Isyarat langkah",
+    "note": "u(t)",
+    "file": "S16.wav",
+    "frames": 316,
+    "captions": [
+      {
+        "start": 0,
+        "end": 152,
+        "text": "Isyarat langkah berpindah dari nol ke satu lalu tetap di satu."
+      },
+      {
+        "start": 152,
+        "end": 316,
+        "text": "Bentuk ini bisa mewakili perubahan masukan saat sakelar diaktifkan."
+      }
+    ]
+  },
+  {
+    "kind": "pulse",
+    "title": "Pulsa persegi",
+    "note": "Lebar pulsa = 1 s",
+    "file": "S17.wav",
+    "frames": 347,
+    "captions": [
+      {
+        "start": 0,
+        "end": 139,
+        "text": "Pulsa persegi naik selama selang tertentu, lalu turun lagi."
+      },
+      {
+        "start": 139,
+        "end": 347,
+        "text": "Karena itu, kita bisa membaca lebar pulsanya dari jarak antara tepi naik dan tepi turun."
+      }
+    ]
+  },
+  {
+    "kind": "impulse",
+    "title": "Impuls satuan diskrit δ[n]",
+    "note": "δ[0] = 1",
+    "file": "S18.wav",
+    "frames": 281,
+    "captions": [
+      {
+        "start": 0,
+        "end": 182,
+        "text": "Pada impuls satuan diskrit, hanya sampel di indeks nol yang bernilai satu."
+      },
+      {
+        "start": 182,
+        "end": 281,
+        "text": "Sampel di indeks yang lain bernilai nol."
+      }
+    ]
+  },
+  {
+    "kind": "dirac",
+    "title": "Impuls Dirac δ(t)",
+    "note": "∫ δ(t) dt = 1 (di seluruh waktu)",
+    "file": "S19.wav",
+    "frames": 324,
+    "captions": [
+      {
+        "start": 0,
+        "end": 167,
+        "text": "Untuk waktu kontinu, impuls Dirac adalah model ideal dengan luas satu."
+      },
+      {
+        "start": 167,
+        "end": 324,
+        "text": "Panah di nol menandai letaknya, dan angka satu menyatakan luasnya."
+      }
+    ]
+  },
+  {
+    "kind": "expo",
+    "title": "Eksponensial meluruh",
+    "note": "x(t) = 2e⁻⁴ᵗ untuk t ≥ 0",
+    "file": "S20.wav",
+    "frames": 345,
+    "captions": [
+      {
+        "start": 0,
+        "end": 184,
+        "text": "Kurva eksponensial meluruh cepat pada awalnya, lalu mendekati nol lebih pelan."
+      },
+      {
+        "start": 184,
+        "end": 345,
+        "text": "Bentuk seperti ini akan muncul kembali saat kita membahas kapasitor."
+      }
+    ]
+  },
+  {
+    "kind": "scope",
+    "title": "Berapa sampel per periode?",
+    "note": "T = 0,5 s  ·  Ts = 0,0625 s",
+    "file": "S21.wav",
+    "frames": 507,
+    "captions": [
+      {
+        "start": 0,
+        "end": 57,
+        "text": "Sekarang coba prediksi."
+      },
+      {
+        "start": 57,
+        "end": 136,
+        "text": "Periodenya tetap setengah detik."
+      },
+      {
+        "start": 136,
+        "end": 327,
+        "text": "Kalau interval sampel kita bagi dua, berapa banyak sampel dalam satu periode?"
+      }
+    ]
+  },
+  {
+    "kind": "answer",
+    "title": "8 sampel per periode",
+    "note": "T / Ts = 0,5 / 0,0625 = 8",
+    "file": "S22.wav",
+    "frames": 354,
+    "captions": [
+      {
+        "start": 0,
+        "end": 47,
+        "text": "Jawabannya delapan."
+      },
+      {
+        "start": 47,
+        "end": 231,
+        "text": "Setengah detik dibagi nol koma nol enam dua lima detik sama dengan delapan."
+      },
+      {
+        "start": 231,
+        "end": 354,
+        "text": "Hitung indeks nol sampai tujuh dalam satu periode."
+      }
+    ]
+  },
+  {
+    "kind": "scope",
+    "title": "Coba sendiri: Ts = 0,25 s",
+    "note": "Tulis x[0], x[1], x[2] dari persamaan sinus",
+    "file": "S23.wav",
+    "frames": 441,
+    "captions": [
+      {
+        "start": 0,
+        "end": 188,
+        "text": "Sebagai latihan, gunakan interval seperempat detik dan tulis tiga nilai pertama."
+      },
+      {
+        "start": 188,
+        "end": 286,
+        "text": "Bandingkan deretnya dengan gelombang asal."
+      },
+      {
+        "start": 286,
+        "end": 441,
+        "text": "Di pertemuan berikutnya, kita akan menggeser dan membalik isyarat."
+      }
+    ]
+  }
+]

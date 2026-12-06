@@ -1,0 +1,325 @@
+{
+  "episode_id": "SL-EP01",
+  "topic": "Dasar isyarat kontinu dan diskrit",
+  "rules_revision": "bd561731516ade4c3726e770b64f4bcb97b57478",
+  "config": {
+    "type": "explainer",
+    "platform": "youtube",
+    "language": "id-ID",
+    "audience": "Mahasiswa Teknik Elektro",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "max_duration_seconds": 600,
+    "storytelling": "hook-context-analysis-conclusion-cta",
+    "theme": {
+      "style": "grafik teknis dan animasi diagram",
+      "colors": [
+        "#14213d",
+        "#fca311",
+        "#ffffff"
+      ],
+      "typography": "sans-serif",
+      "imagery": "grafik vektor dari model matematis",
+      "motion": "subtle purposeful motion",
+      "layout": "safe margins"
+    },
+    "audio": {
+      "tts_provider": "Supertonic-3 local M1",
+      "music": "none"
+    },
+    "subtitles": true,
+    "branding": {
+      "enabled": false
+    },
+    "assets": {
+      "provider": "React/SVG",
+      "reuse": true
+    },
+    "target_duration_seconds": 330
+  },
+  "status": "PLANNED",
+  "research": [
+    {
+      "kind": "fact",
+      "claim": "Isyarat kontinu dan diskrit memiliki domain waktu yang berbeda; sinus direpresentasikan terhadap waktu atau indeks.",
+      "source": "https://ocw.mit.edu/courses/res-6-007-signals-and-systems-spring-2011/pages/readings/"
+    },
+    {
+      "kind": "fact",
+      "claim": "Impuls diskrit bernilai satu pada indeks nol. Impuls kontinu dipahami melalui luasnya.",
+      "source": "https://ocw.mit.edu/courses/res-6-007-signals-and-systems-spring-2011/13f950129c8ddfd54c7c0d91edfd7d93_MITRES_6_007S11_lec03.pdf"
+    },
+    {
+      "kind": "assumption",
+      "claim": "Tegangan sensor adalah model ideal x(t)=2 sin(4πt) V, bukan pengukuran."
+    },
+    {
+      "kind": "estimate",
+      "claim": "Storyboard seri menganggarkan sekitar 5:30. Durasi komposisi sesi ini mengikuti narasi yang telah dikembangkan dan WAV yang diukur."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "S01",
+      "narration": "Pernah melihat gelombang yang mulus di osiloskop, tetapi saat datanya dibuka, yang muncul hanya deretan angka?",
+      "visual": "Kurva tegangan dari persamaan sinus",
+      "motion": "Tampilkan grafik dan label secara bertahap",
+      "asset_ids": [
+        "vector-graphs"
+      ],
+      "estimated_duration_seconds": 8,
+      "on_screen_text": "Satu tegangan, dua tampilan"
+    },
+    {
+      "id": "S02",
+      "narration": "Kedua tampilan ini bisa berasal dari tegangan sensor yang sama. Cara kita memilih titik waktu menentukan bentuk datanya.",
+      "visual": "Kurva sinus dan batang sampel",
+      "motion": "Tampilkan grafik dan label secara bertahap",
+      "asset_ids": [
+        "vector-graphs"
+      ],
+      "estimated_duration_seconds": 9,
+      "on_screen_text": "Kurva dan sampel"
+    },
+    {
+      "id": "S03",
+      "narration": "Isyarat membawa informasi tentang suatu besaran. Di contoh kita, informasinya adalah tegangan sensor yang berubah terhadap waktu.",
+      "visual": "Kurva tegangan dari persamaan sinus",
+      "motion": "Tampilkan grafik dan label secara bertahap",
+      "asset_ids": [
+        "vector-graphs"
+      ],
+      "estimated_duration_seconds": 8,
+      "on_screen_text": "Apa yang dibawa isyarat?"
+    },
+    {
+      "id": "S04",
+      "narration": "Pada model waktu kontinu, kita bisa menanyakan nilai tegangan pada setiap waktu. Termasuk waktu di antara dua tanda pada sumbu.",
+      "visual": "Kurva tegangan dari persamaan sinus",
+      "motion": "Tampilkan grafik dan label secara bertahap",
+      "asset_ids": [
+        "vector-graphs"
+      ],
+      "estimated_duration_seconds": 10,
+      "on_screen_text": "Waktu kontinu"
+    },
+    {
+      "id": "S05",
+      "narration": "Pada deret waktu diskrit, kita membaca nilai pada indeks bulat. Nol untuk sampel pertama, satu untuk sampel berikutnya, dan seterusnya.",
+      "visual": "Kurva sinus dan batang sampel",
+      "motion": "Tampilkan grafik dan label secara bertahap",
+      "asset_ids": [
+        "vector-graphs"
+      ],
+      "estimated_duration_seconds": 10,
+      "on_screen_text": "Waktu diskrit"
+    },
+    {
+      "id": "S06",
+      "narration": "Jika interval sampel kita sebut T S, waktu sampel ke n sama dengan n dikali T S. Indeks n sendiri tidak bersatuan.",
+      "visual": "Kurva sinus dan batang sampel",
+      "motion": "Tampilkan grafik dan label secara bertahap",
+      "asset_ids": [
+        "vector-graphs"
+      ],
+      "estimated_duration_seconds": 10,
+      "on_screen_text": "t = n × Ts"
+    },
+    {
+      "id": "S07",
+      "narration": "Mengambil sampel memilih waktu pengamatan. Sampelnya tetap bisa memiliki amplitudo pecahan, misalnya satu koma empat volt.",
+      "visual": "Kurva sinus dan batang sampel",
+      "motion": "Tampilkan grafik dan label secara bertahap",
+      "asset_ids": [
+        "vector-graphs"
+      ],
+      "estimated_duration_seconds": 8,
+      "on_screen_text": "Sampel dan amplitudo"
+    },
+    {
+      "id": "S08",
+      "narration": "Sekarang kita gunakan satu contoh. Tegangan berbentuk sinus, dengan amplitudo dua volt dan frekuensi dua hertz.",
+      "visual": "Kurva tegangan dari persamaan sinus",
+      "motion": "Tampilkan grafik dan label secara bertahap",
+      "asset_ids": [
+        "vector-graphs"
+      ],
+      "estimated_duration_seconds": 8,
+      "on_screen_text": "Sinus 2 Hz"
+    },
+    {
+      "id": "S09",
+      "narration": "Lihat sumbu vertikal. Gelombang bergerak dari minus dua sampai plus dua volt. Jarak dari garis tengah ke puncak adalah dua volt.",
+      "visual": "Kurva tegangan dari persamaan sinus",
+      "motion": "Tampilkan grafik dan label secara bertahap",
+      "asset_ids": [
+        "vector-graphs"
+      ],
+      "estimated_duration_seconds": 10,
+      "on_screen_text": "Amplitudo 2 V"
+    },
+    {
+      "id": "S10",
+      "narration": "Frekuensi dua hertz berarti dua putaran setiap detik. Maka satu putaran memerlukan setengah detik. Ukur dari satu titik ke titik yang fasenya sama.",
+      "visual": "Kurva sinus dengan penanda satu siklus",
+      "motion": "Tampilkan grafik dan label secara bertahap",
+      "asset_ids": [
+        "vector-graphs"
+      ],
+      "estimated_duration_seconds": 11,
+      "on_screen_text": "Periode 0,5 s"
+    },
+    {
+      "id": "S11",
+      "narration": "Ambil satu sampel setiap nol koma satu dua lima detik. Kita mulai di waktu nol. Tegangan pertamanya nol volt.",
+      "visual": "Kurva dan pengungkapan sampel satu demi satu",
+      "motion": "Tampilkan sampel baru pada setiap shot",
+      "asset_ids": [
+        "vector-graphs"
+      ],
+      "estimated_duration_seconds": 9,
+      "on_screen_text": "n = 0"
+    },
+    {
+      "id": "S12",
+      "narration": "Pada sampel berikutnya, waktu sudah berjalan seperempat periode. Titiknya berada tepat di puncak, dua volt.",
+      "visual": "Kurva dan pengungkapan sampel satu demi satu",
+      "motion": "Tampilkan sampel baru pada setiap shot",
+      "asset_ids": [
+        "vector-graphs"
+      ],
+      "estimated_duration_seconds": 7,
+      "on_screen_text": "n = 1"
+    },
+    {
+      "id": "S13",
+      "narration": "Setelah setengah periode, gelombang melintasi garis tengah lagi. Jadi sampel ketiga kembali bernilai nol.",
+      "visual": "Kurva dan pengungkapan sampel satu demi satu",
+      "motion": "Tampilkan sampel baru pada setiap shot",
+      "asset_ids": [
+        "vector-graphs"
+      ],
+      "estimated_duration_seconds": 7,
+      "on_screen_text": "n = 2"
+    },
+    {
+      "id": "S14",
+      "narration": "Setelah tiga perempat periode, sampel berada di lembah gelombang. Nilainya minus dua volt.",
+      "visual": "Kurva dan pengungkapan sampel satu demi satu",
+      "motion": "Tampilkan sampel baru pada setiap shot",
+      "asset_ids": [
+        "vector-graphs"
+      ],
+      "estimated_duration_seconds": 7,
+      "on_screen_text": "n = 3"
+    },
+    {
+      "id": "S15",
+      "narration": "Pada akhir periode, nilainya kembali nol. Tanda batang menunjukkan nilai tiap sampel. Sampel terakhir juga menjadi titik awal siklus berikutnya.",
+      "visual": "Kurva sinus dan batang sampel",
+      "motion": "Tampilkan grafik dan label secara bertahap",
+      "asset_ids": [
+        "vector-graphs"
+      ],
+      "estimated_duration_seconds": 10,
+      "on_screen_text": "x[n] = 0, 2, 0, −2, 0"
+    },
+    {
+      "id": "S16",
+      "narration": "Isyarat langkah berpindah dari nol ke satu lalu tetap di satu. Bentuk ini bisa mewakili perubahan masukan saat sakelar diaktifkan.",
+      "visual": "Grafik langkah",
+      "motion": "Tampilkan grafik dan label secara bertahap",
+      "asset_ids": [
+        "vector-graphs"
+      ],
+      "estimated_duration_seconds": 10,
+      "on_screen_text": "Isyarat langkah"
+    },
+    {
+      "id": "S17",
+      "narration": "Pulsa persegi naik selama selang tertentu, lalu turun lagi. Karena itu, kita bisa membaca lebar pulsanya dari jarak antara tepi naik dan tepi turun.",
+      "visual": "Grafik pulsa persegi",
+      "motion": "Tampilkan grafik dan label secara bertahap",
+      "asset_ids": [
+        "vector-graphs"
+      ],
+      "estimated_duration_seconds": 11,
+      "on_screen_text": "Pulsa persegi"
+    },
+    {
+      "id": "S18",
+      "narration": "Pada impuls satuan diskrit, hanya sampel di indeks nol yang bernilai satu. Sampel di indeks yang lain bernilai nol.",
+      "visual": "Stem plot impuls diskrit",
+      "motion": "Tampilkan grafik dan label secara bertahap",
+      "asset_ids": [
+        "vector-graphs"
+      ],
+      "estimated_duration_seconds": 9,
+      "on_screen_text": "Impuls satuan diskrit δ[n]"
+    },
+    {
+      "id": "S19",
+      "narration": "Untuk waktu kontinu, impuls Dirac adalah model ideal dengan luas satu. Panah di nol menandai letaknya, dan angka satu menyatakan luasnya.",
+      "visual": "Notasi panah dan label luas",
+      "motion": "Tampilkan grafik dan label secara bertahap",
+      "asset_ids": [
+        "vector-graphs"
+      ],
+      "estimated_duration_seconds": 10,
+      "on_screen_text": "Impuls Dirac δ(t)"
+    },
+    {
+      "id": "S20",
+      "narration": "Kurva eksponensial meluruh cepat pada awalnya, lalu mendekati nol lebih pelan. Bentuk seperti ini akan muncul kembali saat kita membahas kapasitor.",
+      "visual": "Kurva eksponensial",
+      "motion": "Tampilkan grafik dan label secara bertahap",
+      "asset_ids": [
+        "vector-graphs"
+      ],
+      "estimated_duration_seconds": 10,
+      "on_screen_text": "Eksponensial meluruh"
+    },
+    {
+      "id": "S21",
+      "narration": "Sekarang coba prediksi. Periodenya tetap setengah detik. Kalau interval sampel kita bagi dua, berapa banyak sampel dalam satu periode?",
+      "visual": "Grafik sinus dan kartu prediksi",
+      "motion": "Tampilkan grafik dan label secara bertahap",
+      "asset_ids": [
+        "vector-graphs"
+      ],
+      "estimated_duration_seconds": 9,
+      "on_screen_text": "Berapa sampel per periode?"
+    },
+    {
+      "id": "S22",
+      "narration": "Jawabannya delapan. Setengah detik dibagi nol koma nol enam dua lima detik sama dengan delapan. Hitung indeks nol sampai tujuh dalam satu periode.",
+      "visual": "Grid sampling lebih rapat",
+      "motion": "Tampilkan grafik dan label secara bertahap",
+      "asset_ids": [
+        "vector-graphs"
+      ],
+      "estimated_duration_seconds": 11,
+      "on_screen_text": "8 sampel per periode"
+    },
+    {
+      "id": "S23",
+      "narration": "Sebagai latihan, gunakan interval seperempat detik dan tulis tiga nilai pertama. Bandingkan deretnya dengan gelombang asal. Di pertemuan berikutnya, kita akan menggeser dan membalik isyarat.",
+      "visual": "Grid sampling lebih rapat",
+      "motion": "Tampilkan grafik dan label secara bertahap",
+      "asset_ids": [
+        "vector-graphs"
+      ],
+      "estimated_duration_seconds": 12,
+      "on_screen_text": "Coba sendiri: Ts = 0,25 s"
+    }
+  ],
+  "assets": [
+    {
+      "id": "vector-graphs",
+      "version": 1,
+      "relative_path": "src/studio.tsx",
+      "state": "planned"
+    }
+  ]
+}

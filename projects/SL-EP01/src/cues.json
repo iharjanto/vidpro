@@ -1,0 +1,117 @@
+[
+  {
+    "kind": "scope",
+    "title": "Satu tegangan, dua tampilan",
+    "note": "x(t) = 2 sin(4πt) V"
+  },
+  {
+    "kind": "sample",
+    "title": "Kurva dan sampel",
+    "note": "Batang oranye menunjukkan nilai pada waktu sampel"
+  },
+  {
+    "kind": "scope",
+    "title": "Apa yang dibawa isyarat?",
+    "note": ""
+  },
+  {
+    "kind": "scope",
+    "title": "Waktu kontinu",
+    "note": "Sumbu horizontal menunjukkan waktu t dalam detik"
+  },
+  {
+    "kind": "sample",
+    "title": "Waktu diskrit",
+    "note": "n = 0, 1, 2, …"
+  },
+  {
+    "kind": "sample",
+    "title": "t = n × Ts",
+    "note": "Ts = interval sampel"
+  },
+  {
+    "kind": "sample",
+    "title": "Sampel dan amplitudo",
+    "note": ""
+  },
+  {
+    "kind": "scope",
+    "title": "Sinus 2 Hz",
+    "note": "x(t) = 2 sin(4πt) V"
+  },
+  {
+    "kind": "scope",
+    "title": "Amplitudo 2 V",
+    "note": ""
+  },
+  {
+    "kind": "period",
+    "title": "Periode 0,5 s",
+    "note": "f = 2 Hz  ·  T = 1/f"
+  },
+  {
+    "kind": "s0",
+    "title": "n = 0",
+    "note": "t = 0 s   ·   x[0] = 0 V"
+  },
+  {
+    "kind": "s1",
+    "title": "n = 1",
+    "note": "t = 0,125 s   ·   x[1] = 2 V"
+  },
+  {
+    "kind": "s2",
+    "title": "n = 2",
+    "note": "t = 0,250 s   ·   x[2] = 0 V"
+  },
+  {
+    "kind": "s3",
+    "title": "n = 3",
+    "note": "t = 0,375 s   ·   x[3] = −2 V"
+  },
+  {
+    "kind": "sample",
+    "title": "x[n] = 0, 2, 0, −2, 0",
+    "note": "n      0      1      2      3      4  |  x[n] (V)      0      2      0     −2      0"
+  },
+  {
+    "kind": "step",
+    "title": "Isyarat langkah",
+    "note": "u(t)"
+  },
+  {
+    "kind": "pulse",
+    "title": "Pulsa persegi",
+    "note": "Lebar pulsa = 1 s"
+  },
+  {
+    "kind": "impulse",
+    "title": "Impuls satuan diskrit δ[n]",
+    "note": "δ[0] = 1"
+  },
+  {
+    "kind": "dirac",
+    "title": "Impuls Dirac δ(t)",
+    "note": "∫ δ(t) dt = 1 (di seluruh waktu)"
+  },
+  {
+    "kind": "expo",
+    "title": "Eksponensial meluruh",
+    "note": "x(t) = 2e⁻⁴ᵗ untuk t ≥ 0"
+  },
+  {
+    "kind": "scope",
+    "title": "Berapa sampel per periode?",
+    "note": "T = 0,5 s  ·  Ts = 0,0625 s"
+  },
+  {
+    "kind": "answer",
+    "title": "8 sampel per periode",
+    "note": "T / Ts = 0,5 / 0,0625 = 8"
+  },
+  {
+    "kind": "scope",
+    "title": "Coba sendiri: Ts = 0,25 s",
+    "note": "Tulis x[0], x[1], x[2] dari persamaan sinus"
+  }
+]

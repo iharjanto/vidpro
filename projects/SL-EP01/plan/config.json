@@ -1,0 +1,36 @@
+{
+  "type": "explainer",
+  "platform": "youtube",
+  "language": "id-ID",
+  "audience": "Mahasiswa Teknik Elektro",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "max_duration_seconds": 600,
+  "storytelling": "hook-context-analysis-conclusion-cta",
+  "theme": {
+    "style": "grafik teknis dan animasi diagram",
+    "colors": [
+      "#14213d",
+      "#fca311",
+      "#ffffff"
+    ],
+    "typography": "sans-serif",
+    "imagery": "grafik vektor dari model matematis",
+    "motion": "subtle purposeful motion",
+    "layout": "safe margins"
+  },
+  "audio": {
+    "tts_provider": "Supertonic-3 local M1",
+    "music": "none"
+  },
+  "subtitles": true,
+  "branding": {
+    "enabled": false
+  },
+  "assets": {
+    "provider": "React/SVG",
+    "reuse": true
+  },
+  "target_duration_seconds": 330
+}
