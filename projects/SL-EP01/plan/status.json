@@ -1,13 +1,14 @@
 {
   "episode_id": "SL-EP01",
   "state": "BUILDING",
-  "candidate_fingerprint": "d457f981f646c9f54f626f1bd640a6bd47678228feae5cb483a5ed5173a2a52b",
+  "candidate_fingerprint": "4a8d4ca2374b5f9f272b02b15d83a165093b7c24e6864412e1ffe42c591c07a7",
   "frames": 7277,
   "fps": 30,
   "qa": [
     "TypeScript lulus",
     "23 shot dengan poin pengajaran, panel 30/70 dan area subtitel terpisah",
     "23 WAV terpasang pada timeline 7277 frame",
-    "Playback revisi dan keterbacaan visual masih perlu direview"
+    "Playback revisi dan keterbacaan visual masih perlu direview",
+    "Ikon SVG berlabel pada S01, S02 dan S16"
   ]
 }

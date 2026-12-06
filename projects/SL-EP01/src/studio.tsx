@@ -218,10 +218,38 @@ function Captions({captions}:{captions:Cue['captions']}) {
   </div>;
 }
 
-function Plot({kind,focus}:{kind:string;focus:number}) {
+const objects = {
+  sensor: {label:'Sensor', shape:<><rect x="6" y="10" width="26" height="20" rx="5"/><path d="M32 20h9m-23 5a5 5 0 1 0 0-10 5 5 0 0 0 0 10Z"/></>},
+  scope: {label:'Osiloskop', shape:<><rect x="4" y="7" width="40" height="28" rx="5"/><path d="M9 22h5l4-7 5 12 5-6h4m4-5h3m-3 9h3m-18 10v5m-7 0h14"/></>},
+  logger: {label:'Pencatat sampel', shape:<><rect x="8" y="6" width="32" height="34" rx="4"/><path d="M15 15h18m-18 8h11m-11 8h18"/></>},
+  switch: {label:'Sakelar', shape:<><circle cx="11" cy="24" r="3"/><circle cx="37" cy="24" r="3"/><path d="M2 24h6m6-1 17-12m9 13h6"/></>},
+} as const;
+
+type ObjectName=keyof typeof objects;
+
+function ContextIcons({index,focus}:{index:number;focus:number}) {
   const frame=useCurrentFrame();
   const {fps}=useVideoConfig();
-  return <div style={{minWidth:0,alignSelf:'center'}}><Graph kind={kind} frame={frame} focus={focus} fps={fps}/></div>;
+  const items:readonly ObjectName[]=index===0?['sensor','scope','logger']:
+    index===1?['sensor','logger']:index===15?['switch']:[];
+  if(!items.length)return null;
+  return <div style={{display:'flex',justifyContent:'center',alignItems:'center',gap:24,marginBottom:23}}>
+    {items.map((item,order)=>{
+      const progress=reveal(frame,focus+order*fps*.16,fps*.35);
+      return <div key={item} style={{display:'flex',alignItems:'center',gap:11,fontSize:28,fontWeight:700,
+        padding:'8px 14px',background:theme.paper,borderRadius:14,opacity:progress,translate:'0 '+12*(1-progress)+'px'}}>
+        <svg width="43" height="43" viewBox="0 0 48 46" fill="none" stroke={blue}
+          strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{objects[item].shape}</svg>
+        <span>{objects[item].label}</span>
+      </div>;
+    })}
+  </div>;
+}
+
+function Plot({kind,focus,index}:{kind:string;focus:number;index:number}) {
+  const frame=useCurrentFrame();
+  const {fps}=useVideoConfig();
+  return <div style={{minWidth:0,alignSelf:'center'}}><ContextIcons index={index} focus={focus}/><Graph kind={kind} frame={frame} focus={focus} fps={fps}/></div>;
 }
 
 function Shot({cue,index}:{cue:Cue;index:number}) {
@@ -234,7 +262,7 @@ function Shot({cue,index}:{cue:Cue;index:number}) {
     <LessonTitle title={cue.title}/>
     <div style={{display:'grid',gridTemplateColumns:'minmax(0,7fr) minmax(0,3fr)',gap:30,
       position:'absolute',top:265,left:110,right:110,bottom:195}}>
-      <Plot kind={cue.kind} focus={focus}/>
+      <Plot kind={cue.kind} focus={focus} index={index}/>
       <TeachingCue cue={cue} focus={focus} keyword={keyword} speechEnd={speechEnd} points={teachingPoints[index]}/>
     </div>
     <Captions captions={cue.captions}/>
