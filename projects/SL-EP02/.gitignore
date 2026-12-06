@@ -1,0 +1,6 @@
+node_modules/
+.tmp/
+.tts/
+.uv-cache/
+__pycache__/
+episodes/*/content-package/voiceover/

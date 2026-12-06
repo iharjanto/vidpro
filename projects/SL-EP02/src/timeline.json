@@ -1,0 +1,702 @@
+[
+  {
+    "id": "SL-EP02-S01-01",
+    "point": "2 detik, ke arah mana?",
+    "file": "S01.flac",
+    "speech": 281,
+    "frames": 330,
+    "quiz": false,
+    "captions": [
+      {
+        "start": 0,
+        "end": 119,
+        "text": "Pulsa sensor ini aktif dari nol sampai dua detik."
+      },
+      {
+        "start": 119,
+        "end": 281,
+        "text": "Kalau di rumusnya muncul t dikurangi dua, ke mana pulsa ini pindah?"
+      }
+    ]
+  },
+  {
+    "id": "SL-EP02-S01-02",
+    "point": "Tepi pulsa = titik jangkar",
+    "file": "S02.flac",
+    "speech": 333,
+    "frames": 360,
+    "quiz": false,
+    "captions": [
+      {
+        "start": 0,
+        "end": 101,
+        "text": "Pertemuan lalu kita membaca grafik sinyal."
+      },
+      {
+        "start": 101,
+        "end": 171,
+        "text": "Kali ini kita ubah grafiknya."
+      },
+      {
+        "start": 171,
+        "end": 333,
+        "text": "Untuk tahu hasilnya, kita akan melacak titik tempat sinyal berubah."
+      }
+    ]
+  },
+  {
+    "id": "SL-EP02-S02-01",
+    "point": "Tinggi 1 V · lebar 2 s",
+    "file": "S03.flac",
+    "speech": 316,
+    "frames": 330,
+    "quiz": false,
+    "captions": [
+      {
+        "start": 0,
+        "end": 82,
+        "text": "Kita mulai dari pulsa satu volt."
+      },
+      {
+        "start": 82,
+        "end": 226,
+        "text": "Di dalam interval nol sampai dua detik, grafiknya datar."
+      },
+      {
+        "start": 226,
+        "end": 316,
+        "text": "Di luar interval itu, nilainya nol."
+      }
+    ]
+  },
+  {
+    "id": "SL-EP02-S02-02",
+    "point": "2x(t) → 2 V",
+    "file": "S04.flac",
+    "speech": 310,
+    "frames": 310,
+    "quiz": false,
+    "captions": [
+      {
+        "start": 0,
+        "end": 153,
+        "text": "Kalau seluruh sinyal kita kalikan dua, satu volt menjadi dua volt."
+      },
+      {
+        "start": 153,
+        "end": 310,
+        "text": "Pilih satu titik di tengah pulsa, lalu lihat ke mana titik itu naik."
+      }
+    ]
+  },
+  {
+    "id": "SL-EP02-S02-03",
+    "point": "−x(t) → −1 V",
+    "file": "S05.flac",
+    "speech": 301,
+    "frames": 301,
+    "quiz": false,
+    "captions": [
+      {
+        "start": 0,
+        "end": 206,
+        "text": "Kalau dikali minus satu, titik satu volt turun ke minus satu volt pada waktu yang sama."
+      },
+      {
+        "start": 206,
+        "end": 301,
+        "text": "Bayangkan sumbu waktu sebagai cerminnya."
+      }
+    ]
+  },
+  {
+    "id": "SL-EP02-S02-04",
+    "point": "Tepi tetap 0 s dan 2 s",
+    "file": "S06.flac",
+    "speech": 283,
+    "frames": 283,
+    "quiz": false,
+    "captions": [
+      {
+        "start": 0,
+        "end": 51,
+        "text": "Bandingkan ketiganya."
+      },
+      {
+        "start": 51,
+        "end": 283,
+        "text": "Tingginya bisa positif atau negatif, tetapi semua pulsa mulai dan berakhir pada waktu yang sama."
+      }
+    ]
+  },
+  {
+    "id": "SL-EP02-S02-05",
+    "point": "Di luar kurung → kalikan nilai",
+    "file": "S07.flac",
+    "speech": 381,
+    "frames": 381,
+    "quiz": false,
+    "captions": [
+      {
+        "start": 0,
+        "end": 210,
+        "text": "Kalau angka pengali berada di luar fungsi, kita ubah nilai vertikal pada setiap waktu."
+      },
+      {
+        "start": 210,
+        "end": 381,
+        "text": "Nanti kita lihat apa yang terjadi jika angkanya masuk ke dalam kurung."
+      }
+    ]
+  },
+  {
+    "id": "SL-EP02-S03-01",
+    "point": "x(t−2) · mulai saat t−2=0",
+    "file": "S08.flac",
+    "speech": 337,
+    "frames": 337,
+    "quiz": false,
+    "captions": [
+      {
+        "start": 0,
+        "end": 87,
+        "text": "Sekarang kembali ke pertanyaan awal."
+      },
+      {
+        "start": 87,
+        "end": 238,
+        "text": "Pulsa mulai ketika waktu yang dibaca oleh fungsi mencapai nol."
+      },
+      {
+        "start": 238,
+        "end": 337,
+        "text": "Untuk t dikurangi dua, kapan itu terjadi?"
+      }
+    ]
+  },
+  {
+    "id": "SL-EP02-S03-02",
+    "point": "t−2=0 → t=2 s",
+    "file": "S09.flac",
+    "speech": 287,
+    "frames": 300,
+    "quiz": false,
+    "captions": [
+      {
+        "start": 0,
+        "end": 120,
+        "text": "Kalau t sama dengan dua detik, isi kurungnya nol."
+      },
+      {
+        "start": 120,
+        "end": 287,
+        "text": "Jadi tepi awal yang dulu berada di nol sekarang berada di dua detik."
+      }
+    ]
+  },
+  {
+    "id": "SL-EP02-S03-03",
+    "point": "t−2=2 → t=4 s",
+    "file": "S10.flac",
+    "speech": 278,
+    "frames": 300,
+    "quiz": false,
+    "captions": [
+      {
+        "start": 0,
+        "end": 135,
+        "text": "Tepi yang satunya masuk saat isi kurung mencapai dua."
+      },
+      {
+        "start": 135,
+        "end": 204,
+        "text": "Tambah dua pada kedua ruas."
+      },
+      {
+        "start": 204,
+        "end": 278,
+        "text": "Kita dapat waktu empat detik."
+      }
+    ]
+  },
+  {
+    "id": "SL-EP02-S03-04",
+    "point": "x(t−2) aktif pada [2,4] s",
+    "file": "S11.flac",
+    "speech": 385,
+    "frames": 385,
+    "quiz": false,
+    "captions": [
+      {
+        "start": 0,
+        "end": 102,
+        "text": "Tarik garis datar di antara kedua tepi baru."
+      },
+      {
+        "start": 102,
+        "end": 385,
+        "text": "Sekarang kelihatan bahwa kita memperoleh pulsa yang sama, mundur dua detik pada garis waktu, sehingga muncul lebih lambat."
+      }
+    ]
+  },
+  {
+    "id": "SL-EP02-S03-05",
+    "point": "x(t+2) aktif pada [−2,0] s",
+    "file": "S12.flac",
+    "speech": 316,
+    "frames": 316,
+    "quiz": false,
+    "captions": [
+      {
+        "start": 0,
+        "end": 75,
+        "text": "Coba ganti jadi t ditambah dua."
+      },
+      {
+        "start": 75,
+        "end": 177,
+        "text": "Saat t minus dua, isi kurungnya sudah nol."
+      },
+      {
+        "start": 177,
+        "end": 316,
+        "text": "Pulsa pun mulai dua detik lebih awal dan berakhir di nol."
+      }
+    ]
+  },
+  {
+    "id": "SL-EP02-S03-06",
+    "point": "x[n−2] → terlambat 2 sampel",
+    "file": "S13.flac",
+    "speech": 393,
+    "frames": 393,
+    "quiz": false,
+    "captions": [
+      {
+        "start": 0,
+        "end": 93,
+        "text": "Prinsipnya sama untuk sinyal diskrit."
+      },
+      {
+        "start": 93,
+        "end": 350,
+        "text": "Kalau penanda semula muncul di indeks nol, pada x dari n dikurangi dua penandanya muncul di indeks dua."
+      },
+      {
+        "start": 350,
+        "end": 393,
+        "text": "Satuannya sampel."
+      }
+    ]
+  },
+  {
+    "id": "SL-EP02-S04-01",
+    "point": "x(2t) · 2t=0 dan 2t=2",
+    "file": "S14.flac",
+    "speech": 301,
+    "frames": 330,
+    "quiz": false,
+    "captions": [
+      {
+        "start": 0,
+        "end": 137,
+        "text": "Apa yang terjadi kalau waktu di dalam kurung dikali dua?"
+      },
+      {
+        "start": 137,
+        "end": 301,
+        "text": "Kita cari lagi dua waktu ketika isi kurung sama dengan nol dan dua."
+      }
+    ]
+  },
+  {
+    "id": "SL-EP02-S04-02",
+    "point": "x(2t) aktif pada [0,1] s",
+    "file": "S15.flac",
+    "speech": 337,
+    "frames": 337,
+    "quiz": false,
+    "captions": [
+      {
+        "start": 0,
+        "end": 63,
+        "text": "Tepi pertama tetap di nol."
+      },
+      {
+        "start": 63,
+        "end": 250,
+        "text": "Tepi kedua sekarang berada di satu detik, sebab dua kali satu sama dengan dua."
+      },
+      {
+        "start": 250,
+        "end": 337,
+        "text": "Jadi lebar pulsa tinggal satu detik."
+      }
+    ]
+  },
+  {
+    "id": "SL-EP02-S04-03",
+    "point": "x(t/2) aktif pada [0,4] s",
+    "file": "S16.flac",
+    "speech": 356,
+    "frames": 356,
+    "quiz": false,
+    "captions": [
+      {
+        "start": 0,
+        "end": 199,
+        "text": "Kalau argumennya t dibagi dua, fungsi mencapai waktu dua ketika t sudah empat detik."
+      },
+      {
+        "start": 199,
+        "end": 356,
+        "text": "Lebar pulsa menjadi dua kali lipat, dan tingginya tetap satu volt."
+      }
+    ]
+  },
+  {
+    "id": "SL-EP02-S04-04",
+    "point": "x(−t) · 0→0 dan 2→−2",
+    "file": "S17.flac",
+    "speech": 337,
+    "frames": 337,
+    "quiz": false,
+    "captions": [
+      {
+        "start": 0,
+        "end": 217,
+        "text": "Untuk membalik waktu, kita cari kapan minus t bernilai nol dan kapan minus t bernilai dua."
+      },
+      {
+        "start": 217,
+        "end": 260,
+        "text": "Tepi di nol tetap."
+      },
+      {
+        "start": 260,
+        "end": 337,
+        "text": "Tepi di dua pindah ke minus dua."
+      }
+    ]
+  },
+  {
+    "id": "SL-EP02-S04-05",
+    "point": "Ujung akhir menjadi ujung awal",
+    "file": "S18.flac",
+    "speech": 391,
+    "frames": 391,
+    "quiz": false,
+    "captions": [
+      {
+        "start": 0,
+        "end": 121,
+        "text": "Pada pulsa persegi, pembalikan arah sulit terlihat."
+      },
+      {
+        "start": 121,
+        "end": 173,
+        "text": "Coba gunakan tanjakan."
+      },
+      {
+        "start": 173,
+        "end": 391,
+        "text": "Bagian tertinggi yang semula di kanan sekarang muncul di kiri, lalu grafik turun menuju nol."
+      }
+    ]
+  },
+  {
+    "id": "SL-EP02-S04-06",
+    "point": "Di dalam kurung → petakan waktu",
+    "file": "S19.flac",
+    "speech": 383,
+    "frames": 383,
+    "quiz": false,
+    "captions": [
+      {
+        "start": 0,
+        "end": 77,
+        "text": "Cek dua hal sebelum menggambar."
+      },
+      {
+        "start": 77,
+        "end": 152,
+        "text": "Berapa jarak antara tepi baru?"
+      },
+      {
+        "start": 152,
+        "end": 236,
+        "text": "Lalu, apakah urutan titik berubah?"
+      },
+      {
+        "start": 236,
+        "end": 383,
+        "text": "Dengan dua cek ini, kita bisa membaca skala dan arah waktu."
+      }
+    ]
+  },
+  {
+    "id": "SL-EP02-S05-01",
+    "point": "x(2t−4) · prediksi kedua tepi",
+    "file": "S20.flac",
+    "speech": 387,
+    "frames": 567,
+    "quiz": true,
+    "captions": [
+      {
+        "start": 0,
+        "end": 89,
+        "text": "Sekarang coba gabungkan dua operasi."
+      },
+      {
+        "start": 89,
+        "end": 238,
+        "text": "Pulsa asal aktif saat argumennya berada dari nol sampai dua."
+      },
+      {
+        "start": 238,
+        "end": 387,
+        "text": "Kalau argumennya dua t dikurangi empat, di mana pulsa aktif?"
+      }
+    ]
+  },
+  {
+    "id": "SL-EP02-S05-02",
+    "point": "0 ≤ 2t−4 ≤ 2",
+    "file": "S21.flac",
+    "speech": 364,
+    "frames": 364,
+    "quiz": false,
+    "captions": [
+      {
+        "start": 0,
+        "end": 87,
+        "text": "Tulis syarat aktif dalam satu baris."
+      },
+      {
+        "start": 87,
+        "end": 364,
+        "text": "Nol kurang dari atau sama dengan dua t dikurangi empat, dan dua t dikurangi empat kurang dari atau sama dengan dua."
+      }
+    ]
+  },
+  {
+    "id": "SL-EP02-S05-03",
+    "point": "4 ≤ 2t ≤ 6",
+    "file": "S22.flac",
+    "speech": 270,
+    "frames": 300,
+    "quiz": false,
+    "captions": [
+      {
+        "start": 0,
+        "end": 78,
+        "text": "Tambahkan empat ke ketiga ruas."
+      },
+      {
+        "start": 78,
+        "end": 270,
+        "text": "Nol menjadi empat, dua t dikurangi empat menjadi dua t, dan dua menjadi enam."
+      }
+    ]
+  },
+  {
+    "id": "SL-EP02-S05-04",
+    "point": "2 ≤ t ≤ 3",
+    "file": "S23.flac",
+    "speech": 306,
+    "frames": 306,
+    "quiz": false,
+    "captions": [
+      {
+        "start": 0,
+        "end": 64,
+        "text": "Bagi semuanya dengan dua."
+      },
+      {
+        "start": 64,
+        "end": 140,
+        "text": "Kita dapat batas dua dan tiga."
+      },
+      {
+        "start": 140,
+        "end": 306,
+        "text": "Karena pembaginya positif, arah kedua tanda pertidaksamaan tetap."
+      }
+    ]
+  },
+  {
+    "id": "SL-EP02-S05-05",
+    "point": "[2,3] s · lebar 1 s",
+    "file": "S24.flac",
+    "speech": 312,
+    "frames": 360,
+    "quiz": false,
+    "captions": [
+      {
+        "start": 0,
+        "end": 113,
+        "text": "Pulsa kini aktif dari dua sampai tiga detik."
+      },
+      {
+        "start": 113,
+        "end": 171,
+        "text": "Kita bisa cek ujungnya."
+      },
+      {
+        "start": 171,
+        "end": 240,
+        "text": "Jika t dua, argumennya nol."
+      },
+      {
+        "start": 240,
+        "end": 312,
+        "text": "Jika t tiga, argumennya dua."
+      }
+    ]
+  },
+  {
+    "id": "SL-EP02-S05-06",
+    "point": "2t−4 = 2(t−2)",
+    "file": "S25.flac",
+    "speech": 375,
+    "frames": 375,
+    "quiz": false,
+    "captions": [
+      {
+        "start": 0,
+        "end": 81,
+        "text": "Faktorkan dua, lalu baca hasilnya."
+      },
+      {
+        "start": 81,
+        "end": 375,
+        "text": "Kalau kita mulai dari grafik asli, rapatkan lebih dulu dengan x dari dua t, kemudian geser hasil rapatan dua detik ke kanan."
+      }
+    ]
+  },
+  {
+    "id": "SL-EP02-S05-07",
+    "point": "t_baru = (τ−b)/a",
+    "file": "S26.flac",
+    "speech": 327,
+    "frames": 360,
+    "quiz": false,
+    "captions": [
+      {
+        "start": 0,
+        "end": 167,
+        "text": "Untuk x dari a t ditambah b, ambil waktu lama yang ingin kamu lacak."
+      },
+      {
+        "start": 167,
+        "end": 241,
+        "text": "Kurangi b, lalu bagi dengan a."
+      },
+      {
+        "start": 241,
+        "end": 327,
+        "text": "Rumus ini berlaku saat a tidak nol."
+      }
+    ]
+  },
+  {
+    "id": "SL-EP02-S06-01",
+    "point": "x(−t+1) · tepinya di mana?",
+    "file": "S27.flac",
+    "speech": 306,
+    "frames": 546,
+    "quiz": true,
+    "captions": [
+      {
+        "start": 0,
+        "end": 33,
+        "text": "Giliran kamu."
+      },
+      {
+        "start": 33,
+        "end": 153,
+        "text": "Tulis waktu baru untuk dua tepi dari pulsa awal."
+      },
+      {
+        "start": 153,
+        "end": 306,
+        "text": "Lalu tandai tepi mana yang muncul lebih dulu setelah dibalik."
+      }
+    ]
+  },
+  {
+    "id": "SL-EP02-S06-02",
+    "point": "0→1 s · 2→−1 s",
+    "file": "S28.flac",
+    "speech": 354,
+    "frames": 390,
+    "quiz": false,
+    "captions": [
+      {
+        "start": 0,
+        "end": 103,
+        "text": "Jika isi kurung nol, t sama dengan satu."
+      },
+      {
+        "start": 103,
+        "end": 221,
+        "text": "Jika isi kurung dua, t sama dengan minus satu."
+      },
+      {
+        "start": 221,
+        "end": 354,
+        "text": "Jadi tepi asal dua detik sekarang muncul lebih dulu."
+      }
+    ]
+  },
+  {
+    "id": "SL-EP02-S06-03",
+    "point": "x(−t+1) aktif pada [−1,1] s",
+    "file": "S29.flac",
+    "speech": 347,
+    "frames": 360,
+    "quiz": false,
+    "captions": [
+      {
+        "start": 0,
+        "end": 99,
+        "text": "Urutkan posisi baru dari kiri ke kanan."
+      },
+      {
+        "start": 99,
+        "end": 223,
+        "text": "Hasilnya aktif dari minus satu sampai satu detik."
+      },
+      {
+        "start": 223,
+        "end": 347,
+        "text": "Tingginya tetap satu volt karena pengalinya satu."
+      }
+    ]
+  },
+  {
+    "id": "SL-EP02-S06-04",
+    "point": "Ambil jangkar · petakan · gambar",
+    "file": "S30.flac",
+    "speech": 502,
+    "frames": 502,
+    "quiz": false,
+    "captions": [
+      {
+        "start": 0,
+        "end": 215,
+        "text": "Sebelum menggambar, pilih titik perubahan, hitung posisi baru, lalu susun kembali grafiknya."
+      },
+      {
+        "start": 215,
+        "end": 315,
+        "text": "Coba metode yang sama pada sinyal tanjakan."
+      },
+      {
+        "start": 315,
+        "end": 502,
+        "text": "Di pertemuan berikutnya kita akan menguji sifat sistem yang mengolah sinyal ini."
+      }
+    ]
+  }
+]

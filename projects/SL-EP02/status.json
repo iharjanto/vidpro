@@ -1,0 +1,19 @@
+{
+  "episode_id": "SL-EP02",
+  "state": "BUILDING",
+  "last_valid_state": "PLANNED",
+  "phase": "BUILD",
+  "rules_revision": "1a31ac3da3ea5a5e7d5a4d6c15d265948c93b4b3",
+  "scene_count": 30,
+  "frames": 10890,
+  "fps": 30,
+  "duration_seconds": 363,
+  "preview_candidate_fingerprint": "15634c66f835e9194d38a49a7c69bab622084e917b39260af74b5007a08305c2",
+  "qa": [
+    "TypeScript lulus dan bundle Studio berhasil dikompilasi",
+    "30 audio FLAC diperiksa lossless terhadap WAV PCM asli",
+    "Jeda latihan 6 dan 8 detik diperiksa pada timeline",
+    "Waktu subtitle per kalimat diperkirakan dari durasi narasi"
+  ],
+  "blocker": "Browser tidak dapat mengakses localhost:3152. Playback menyeluruh, keterbacaan dan sinkronisasi audio-visual masih perlu diperiksa di Studio."
+}

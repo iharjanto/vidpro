@@ -1,0 +1,36 @@
+{
+  "type": "explainer",
+  "platform": "youtube",
+  "language": "id-ID",
+  "audience": "Mahasiswa Teknik Elektro",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "max_duration_seconds": 600,
+  "storytelling": "hook-context-analysis-conclusion-cta",
+  "theme": {
+    "style": "grafik teknis animasi vektor",
+    "colors": [
+      "#14213d",
+      "#fca311",
+      "#ffffff"
+    ],
+    "typography": "sans-serif",
+    "imagery": "grafik analitik dan diagram SVG orisinal",
+    "motion": "animasi berbasis frame mengikuti narasi",
+    "layout": "sekitar 30% poin dan data, 70% grafik, area subtitel terpisah"
+  },
+  "audio": {
+    "tts_provider": "Supertonic-3 local M1",
+    "music": "none"
+  },
+  "subtitles": true,
+  "branding": {
+    "enabled": false
+  },
+  "assets": {
+    "provider": "React/SVG",
+    "reuse": true
+  },
+  "target_duration_seconds": 330
+}
