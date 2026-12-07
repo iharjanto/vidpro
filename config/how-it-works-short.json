@@ -1,0 +1,63 @@
+{
+  "type": "how-it-works-short",
+  "platform": "youtube-shorts",
+  "language": "id-ID",
+  "audience": "general engineering beginners",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "max_duration_seconds": 45,
+  "target_duration_seconds": 45,
+  "storytelling": "hook-overview-input-processing-action-feedback-output-closing",
+  "theme": {
+    "style": "engineering visual explainer",
+    "colors": [
+      "#0B1526",
+      "#38BDF8",
+      "#FBBF24",
+      "#34D399",
+      "#FFFFFF"
+    ],
+    "typography": "sans-serif",
+    "imagery": "real footage and accurate technical diagrams",
+    "motion": "progressive signal flow and purposeful kinetic typography",
+    "layout": "70% graphics 30% text; vertical safe margins"
+  },
+  "audio": {
+    "tts_provider": null,
+    "music": "licensed only"
+  },
+  "subtitles": true,
+  "branding": {
+    "enabled": false
+  },
+  "assets": {
+    "provider": "chatgpt",
+    "reuse": true
+  },
+  "content_strategy": {
+    "minimum_real_footage_seconds": 18,
+    "footage_rule": "Count only verified real footage on screen, not AI images; do not double-count overlays.",
+    "scene_boundaries_seconds": [
+      0,
+      4,
+      10,
+      16,
+      23,
+      30,
+      35,
+      41,
+      45
+    ],
+    "narration": "natural Indonesian, one mechanism, context before technical terms",
+    "approval": "Studio-first; no rendering without exact fingerprint approval"
+  },
+  "components": [
+    "SystemOverview",
+    "SignalFlow",
+    "FeedbackLoop",
+    "RealFootageOverlay",
+    "KineticTypography"
+  ],
+  "codec": "h264"
+}
